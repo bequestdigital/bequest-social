@@ -424,6 +424,16 @@ async function publishOne(date, opts) {
   }
 
   const pkg = readJSON(file);
+
+  // Optional earliest publish time (ISO with offset). The cron fires hours late
+  // and unpredictably, so a post meant for a specific slot sits here until then;
+  // a dispatch with an explicit date (--force) still overrides for retries.
+  const notBefore = pkg.meta?.not_before;
+  if (notBefore && !opts.force && Date.now() < Date.parse(notBefore)) {
+    console.log(`${date}: held until ${notBefore} (meta.not_before) — not publishing on this run.`);
+    return;
+  }
+
   const imageFiles = pkg.image.files || [];
   const imagePaths = imageFiles.map((f) => path.join(APPROVED, f));
 

@@ -1,0 +1,48 @@
+{
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "weekday": "Mon",
+  "week": 19,
+  "weekTheme": "Built to Last Scorecard",
+  "type": "ASK",
+  "hook": "You built something that matters for the kingdom. Now it rises and falls on whether people can find it.",
+  "facebook": {
+    "text": "You built something that matters for the kingdom. A small business, a side hustle, a podcast, a website.\n\nNow it rises and falls on whether people can find it.\n\nOur free Built to Last Scorecard takes about five minutes. Answer 24 quick questions and you'll see your score and what to fix first.\n\nhttps://mybequestdigital.com/get-started?utm_source=facebook&utm_medium=social&utm_campaign=scorecard-ad"
+  },
+  "instagram": {
+    "text": "You built something that matters for the kingdom. A small business, a side hustle, a podcast, a website.\n\nNow it rises and falls on whether people can find it.\n\nOur free Built to Last Scorecard takes about five minutes. Answer 24 quick questions and you'll see your score and what to fix first.\n\nStart at mybequestdigital.com/get-started",
+    "hashtags": [
+      "christianbusiness",
+      "smallbusinessmarketing",
+      "ministrymarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Built something for the kingdom? It only grows if people can find it. Our free Built to Last Scorecard takes about five minutes and shows you what to fix first. https://mybequestdigital.com/get-started?utm_source=x&utm_medium=social&utm_campaign=scorecard-ad"
+    ]
+  },
+  "direction": "Alex's own 67s UGC ad read (single iPhone take, B-roll, captions, safe-zone layout) driving to the new /get-started scorecard landing page. Hand-cut 11/27-11/29.",
+  "image": {
+    "template": "promo-video",
+    "data": {
+      "source": "Bequest ad v5 (EM Ad Read 2026-11 folder)"
+    },
+    "alt": "Alex Kocman of Bequest Digital talking to the camera outdoors, with captions and short stock clips, inviting small business owners and ministry leaders to take the free Built to Last Scorecard at mybequestdigital.com/get-started.",
+    "files": [
+      "2026-11-30.jpg"
+    ]
+  },
+  "video": {
+    "url": "https://poaster.co/promo/bequest-scorecard-ad.mp4",
+    "duration_seconds": 67.05,
+    "aspect": "9:16 (1080x1920)"
+  },
+  "meta": {
+    "status": "approved",
+    "generated_at": "2026-11-29T16:30:00.000Z",
+    "generator": "hand-authored-local",
+    "notes": "Hand-authored (Alex 11/29/26: queue for the optimal time Monday with a caption and link to the /get-started funnel). Captions humanized; every figure (24 questions, about five minutes) matches the live /get-started page. UTM source per platform; /get-started forces source=get-started for ClickUp. Held until 12:40 PM ET Monday via meta.not_before (Sprout Social 2026: Monday FB peak 12-1 PM, IG 2-4 PM); a local launchd job dispatches publish at 12:45 PM ET, and the 1 PM retry cron is the fallback.",
+    "not_before": "2026-11-30T12:40:00-05:00"
+  }
+}
