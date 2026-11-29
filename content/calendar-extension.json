@@ -224,7 +224,52 @@
         "model": "claude-sonnet-4-6",
         "strategy_updated_at": "2026-11-20T19:32:45.241Z"
       }
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "weekday": "Mon",
+      "week": 19,
+      "weekTheme": "Finish the Year with Clarity",
+      "type": "TIP",
+      "hook": "Your website's homepage has one job in December: tell a tired, distracted person exactly what you do and why it matters.",
+      "direction": "Angle: December visitors are overwhelmed — your homepage needs to do less, not more. Cover: hero statement clarity, one clear CTA, remove anything that makes them work. Graphic: tip card (numbered list) — '3 things to tighten on your homepage before year-end traffic peaks.'",
+      "planned": {
+        "at": "2026-11-29T19:06:14.985Z",
+        "model": "claude-sonnet-4-6",
+        "strategy_updated_at": "2026-11-27T20:36:39.739Z"
+      }
+    },
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "weekday": "Wed",
+      "week": 19,
+      "weekTheme": "Finish the Year with Clarity",
+      "type": "POV",
+      "hook": "December is not the time to launch something new. It's the time to make what you already built impossible to miss.",
+      "direction": "Angle: contrarian push against the instinct to add more in the final stretch. Cover: amplify and clarify existing content rather than creating fresh campaigns; stewardship of what's already been built. Graphic: quote card — pull the core POV line as the main text, Bequest Digital attribution below.",
+      "planned": {
+        "at": "2026-11-29T19:06:14.985Z",
+        "model": "claude-sonnet-4-6",
+        "strategy_updated_at": "2026-11-27T20:36:39.739Z"
+      }
+    },
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "weekday": "Fri",
+      "week": 19,
+      "weekTheme": "Finish the Year with Clarity",
+      "type": "ASK",
+      "hook": "If January 1 is the deadline, the planning conversation needs to happen this week. Is your message ready for a new year?",
+      "direction": "Angle: urgency without pressure — the new year is close, clarity work takes time. Cover: invite followers to start a conversation now before the calendar flips. End with a simple CTA to reach out. Graphic: ig-native — short punchy lines, casual tone, feels like a real person asking a real question.",
+      "planned": {
+        "at": "2026-11-29T19:06:14.985Z",
+        "model": "claude-sonnet-4-6",
+        "strategy_updated_at": "2026-11-27T20:36:39.739Z"
+      }
     }
   ],
-  "updated_at": "2026-11-22T18:23:18.916Z"
+  "updated_at": "2026-11-29T19:06:14.986Z"
 }

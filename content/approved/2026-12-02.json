@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "week": 19,
+  "weekTheme": "Finish the Year with Clarity",
+  "type": "POV",
+  "hook": "December is not the time to launch something new. It's the time to make what you already built impossible to miss.",
+  "direction": "Angle: contrarian push against the instinct to add more in the final stretch. Cover: amplify and clarify existing content rather than creating fresh campaigns; stewardship of what's already been built. Graphic: quote card — pull the core POV line as the main text, Bequest Digital attribution below.",
+  "facebook": {
+    "text": "December is not the time to launch something new. It's the time to make what you already built impossible to miss.\n\nYou've spent the year creating. Blog posts, emails, social content, maybe a new page or two on your site. Most of it did its job once and then quietly disappeared.\n\nThe instinct at year-end is to add more. Resist it. The better move is to go back to what already works and put it in front of the right people again. Amplify it. Clarify it. Let it finish the year strong.\n\nGood stewardship means getting full use out of what you've already built."
+  },
+  "instagram": {
+    "text": "December is not the time to launch something new. It's the time to make what you already built impossible to miss.\n\nThe instinct is to add more in the final stretch. A new campaign, a new series, something fresh.\n\nBut the better move is simpler: go back to what you've already made and put it in front of the right people. Amplify it. Clarify it. Let it do the work it was always capable of doing.\n\nGood stewardship means getting full use out of what you've already built.",
+    "hashtags": [
+      "churchcommunications",
+      "nonprofitmarketing",
+      "christianbusiness",
+      "contentmarketing",
+      "ministrymarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "December is not the time to launch something new. It's the time to make what you already built impossible to miss. Amplify. Clarify. Finish strong."
+    ]
+  },
+  "image": {
+    "template": "quote-card",
+    "data": {
+      "quote": "December is not the time to launch something new. It's the time to make what you already built impossible to miss.",
+      "attribution": "Bequest Digital",
+      "eyebrow": "Finish the Year with Clarity"
+    },
+    "alt": "Quote card with the text: December is not the time to launch something new. It's the time to make what you already built impossible to miss. Attributed to Bequest Digital.",
+    "files": [
+      "2026-12-02.jpg"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-11-29T19:06:25.128Z",
+    "model": "claude-sonnet-4-6",
+    "generator": "api"
+  }
+}
