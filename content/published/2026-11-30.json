@@ -39,10 +39,32 @@
     "aspect": "9:16 (1080x1920)"
   },
   "meta": {
-    "status": "approved",
+    "status": "published",
     "generated_at": "2026-11-29T16:30:00.000Z",
     "generator": "hand-authored-local",
     "notes": "Hand-authored (Alex 11/29/26: queue for the optimal time Monday with a caption and link to the /get-started funnel). Captions humanized; every figure (24 questions, about five minutes) matches the live /get-started page. UTM source per platform; /get-started forces source=get-started for ClickUp. Held until 12:40 PM ET Monday via meta.not_before (Sprout Social 2026: Monday FB peak 12-1 PM, IG 2-4 PM); a local launchd job dispatches publish at 12:45 PM ET, and the 1 PM retry cron is the fallback.",
     "not_before": "2026-11-30T12:40:00-05:00"
+  },
+  "results": {
+    "fb": {
+      "ok": true,
+      "id": "1683446640090668",
+      "video": true,
+      "at": "2026-11-30T17:45:31.186Z"
+    },
+    "ig": {
+      "ok": true,
+      "id": "18126085733284569",
+      "video": true,
+      "at": "2026-11-30T17:46:26.886Z"
+    },
+    "x": {
+      "ok": true,
+      "id": "2127459319809515822",
+      "thread_ids": [
+        "2127459319809515822"
+      ],
+      "at": "2026-11-30T17:46:42.989Z"
+    }
   }
 }
