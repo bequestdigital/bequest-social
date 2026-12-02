@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-30",
+  "type": "ASK",
+  "template": "promo-video",
+  "weekday": 1,
+  "hook": "You built something that matters for the kingdom. Now it rises and falls on whether people can find it.",
+  "week_theme": "Built to Last Scorecard",
+  "image_count": 1,
+  "published_at": "2026-11-30T17:45:31.186Z",
+  "channels": {
+    "fb": {
+      "error": "Graph GET /1683446640090668: {\"message\":\"(#100) Tried accessing nonexisting field (shares)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVQLiS9kDtee_qx1uyUsS2W\"}"
+    },
+    "ig": {
+      "permalink": "https://www.instagram.com/reel/DgX-Os-Brt7/",
+      "created_time": "2026-11-30T17:46:20+0000",
+      "media_type": "VIDEO",
+      "likes": 1,
+      "comments": 0,
+      "saved": 1,
+      "shares": 0,
+      "engagement": 2,
+      "reach": 10,
+      "views": 12,
+      "total_interactions": 2
+    },
+    "x": {
+      "created_time": "2026-11-30T17:46:42.000Z",
+      "likes": 10,
+      "reposts": 3,
+      "replies": 0,
+      "quotes": 1,
+      "bookmarks": 2,
+      "engagement": 16,
+      "impressions": 1009,
+      "clicks": 26
+    }
+  },
+  "snapshots": [
+    {
+      "at": "2026-12-02T10:00:14.643Z",
+      "age_days": 2,
+      "channels": {
+        "fb": {
+          "error": true
+        },
+        "ig": {
+          "likes": 1,
+          "comments": 0,
+          "saved": 1,
+          "shares": 0,
+          "engagement": 2,
+          "reach": 10,
+          "views": 12,
+          "total_interactions": 2
+        },
+        "x": {
+          "likes": 10,
+          "reposts": 3,
+          "replies": 0,
+          "quotes": 1,
+          "bookmarks": 2,
+          "engagement": 16,
+          "impressions": 1009,
+          "clicks": 26
+        }
+      }
+    }
+  ],
+  "fetched_at": "2026-12-02T10:00:14.643Z",
+  "age_days_at_fetch": 2,
+  "matured": false
+}

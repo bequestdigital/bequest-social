@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-27",
+  "type": "POV",
+  "template": "ig-native",
+  "weekday": 5,
+  "hook": "Thanksgiving is the one day your audience is already thinking about gratitude. Most organizations say nothing.",
+  "week_theme": "Gratitude, Generosity, Year-End",
+  "image_count": 1,
+  "published_at": "2026-11-27T22:23:47.665Z",
+  "channels": {
+    "fb": {
+      "permalink": "https://www.facebook.com/122131559427264758/posts/122134878309264758",
+      "created_time": "2026-11-27T22:23:43+0000",
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0,
+      "views": 1,
+      "reach": 1,
+      "clicks": 0
+    },
+    "ig": {
+      "permalink": "https://www.instagram.com/p/DgQvrtVpWH2/",
+      "created_time": "2026-11-27T22:23:54+0000",
+      "media_type": "IMAGE",
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "engagement": 0,
+      "reach": 1,
+      "views": 4,
+      "total_interactions": 0
+    },
+    "x": {
+      "created_time": "2026-11-27T22:23:58.000Z",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "engagement": 0,
+      "impressions": 21,
+      "clicks": null
+    }
+  },
+  "snapshots": [
+    {
+      "at": "2026-12-02T10:00:13.412Z",
+      "age_days": 5,
+      "channels": {
+        "fb": {
+          "reactions": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "views": 1,
+          "reach": 1,
+          "clicks": 0
+        },
+        "ig": {
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "engagement": 0,
+          "reach": 1,
+          "views": 4,
+          "total_interactions": 0
+        },
+        "x": {
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "engagement": 0,
+          "impressions": 21,
+          "clicks": null
+        }
+      }
+    }
+  ],
+  "fetched_at": "2026-12-02T10:00:13.412Z",
+  "age_days_at_fetch": 5,
+  "matured": true
+}

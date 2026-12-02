@@ -1,11 +1,11 @@
 {
-  "at": "2026-11-27T20:36:35.013Z",
-  "posts_checked": 16,
+  "at": "2026-12-02T10:00:17.931Z",
+  "posts_checked": 17,
   "channels": {
     "fb": {
       "ok": 14,
       "permission": 0,
-      "other": 2
+      "other": 3
     },
     "fb_insights": {
       "ok": 14,
@@ -13,17 +13,17 @@
       "other": 0
     },
     "ig": {
-      "ok": 16,
+      "ok": 17,
       "permission": 0,
       "other": 0
     },
     "ig_insights": {
-      "ok": 16,
+      "ok": 17,
       "permission": 0,
       "other": 0
     },
     "x": {
-      "ok": 16,
+      "ok": 17,
       "permission": 0,
       "other": 0
     }

@@ -1,39 +1,39 @@
 {
   "brand": "bequest",
-  "built_at": "2026-11-27T20:36:39.736Z",
-  "metrics_fetched_at": "2026-11-27T20:36:34.158Z",
-  "posts_total": 52,
-  "posts_matured": 51,
+  "built_at": "2026-12-02T10:00:24.907Z",
+  "metrics_fetched_at": "2026-12-02T10:00:16.323Z",
+  "posts_total": 55,
+  "posts_matured": 53,
   "posts_scored": 0,
   "channel_medians": {
     "fb": {
-      "n": 46,
+      "n": 48,
       "engagement": 0,
       "reach": 1
     },
     "ig": {
-      "n": 50,
+      "n": 52,
       "engagement": 1,
       "reach": 7
     },
     "x": {
-      "n": 50,
+      "n": 52,
       "engagement": 0,
-      "reach": 8
+      "reach": 8.5
     }
   },
   "channels_scored": [],
   "channel_coverage": {
     "fb": {
-      "ok": 47,
-      "error": 5
+      "ok": 49,
+      "error": 6
     },
     "ig": {
-      "ok": 51,
+      "ok": 54,
       "error": 1
     },
     "x": {
-      "ok": 51,
+      "ok": 54,
       "error": 1
     }
   },
