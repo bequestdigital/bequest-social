@@ -59,9 +59,29 @@
     ]
   },
   "meta": {
-    "status": "queued",
+    "status": "published",
     "generated_at": "2026-10-31T20:00:00.000Z",
     "generator": "hand-authored-local",
     "notes": "Poaster promo from HeyCatch-generated assets (Alex 10/31/26). Captions humanized + diffed; claims checked against content/poaster-facts.json. Thursday slot keeps the week at 25% Poaster."
+  },
+  "results": {
+    "fb": {
+      "ok": true,
+      "id": "996611156867180_122135316285264758",
+      "at": "2026-12-03T16:07:40.787Z"
+    },
+    "ig": {
+      "ok": true,
+      "id": "17969947923208523",
+      "at": "2026-12-03T16:08:25.416Z"
+    },
+    "x": {
+      "ok": true,
+      "id": "2128521765089353866",
+      "thread_ids": [
+        "2128521765089353866"
+      ],
+      "at": "2026-12-03T16:08:29.830Z"
+    }
   }
 }
