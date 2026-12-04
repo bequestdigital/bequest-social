@@ -289,9 +289,44 @@
           "clicks": null
         }
       }
+    },
+    {
+      "at": "2026-12-04T20:14:07.196Z",
+      "age_days": 25,
+      "channels": {
+        "fb": {
+          "reactions": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "views": 0,
+          "reach": 0,
+          "clicks": 0
+        },
+        "ig": {
+          "likes": 1,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "engagement": 1,
+          "reach": 6,
+          "views": 11,
+          "total_interactions": 1
+        },
+        "x": {
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "engagement": 0,
+          "impressions": 24,
+          "clicks": null
+        }
+      }
     }
   ],
-  "fetched_at": "2026-12-02T09:59:56.307Z",
-  "age_days_at_fetch": 23,
+  "fetched_at": "2026-12-04T20:14:07.196Z",
+  "age_days_at_fetch": 25,
   "matured": true
 }

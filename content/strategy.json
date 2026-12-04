@@ -1,10 +1,10 @@
 {
   "brand": "bequest",
-  "updated_at": "2026-12-02T10:00:24.910Z",
+  "updated_at": "2026-12-04T20:14:34.630Z",
   "sample": {
     "scored": 0,
-    "matured": 53,
-    "total": 55
+    "matured": 55,
+    "total": 57
   },
   "data_quality": {
     "usable_channels": [

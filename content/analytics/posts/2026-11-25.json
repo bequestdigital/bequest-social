@@ -28,8 +28,8 @@
       "saved": 0,
       "shares": 0,
       "engagement": 2,
-      "reach": 12,
-      "views": 17,
+      "reach": 13,
+      "views": 18,
       "total_interactions": 3
     },
     "x": {
@@ -114,9 +114,44 @@
           "clicks": null
         }
       }
+    },
+    {
+      "at": "2026-12-04T20:14:20.497Z",
+      "age_days": 9,
+      "channels": {
+        "fb": {
+          "reactions": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "views": 0,
+          "reach": 0,
+          "clicks": 0
+        },
+        "ig": {
+          "likes": 2,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "engagement": 2,
+          "reach": 13,
+          "views": 18,
+          "total_interactions": 3
+        },
+        "x": {
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "engagement": 0,
+          "impressions": 12,
+          "clicks": null
+        }
+      }
     }
   ],
-  "fetched_at": "2026-12-02T10:00:12.040Z",
-  "age_days_at_fetch": 7,
+  "fetched_at": "2026-12-04T20:14:20.497Z",
+  "age_days_at_fetch": 9,
   "matured": true
 }
