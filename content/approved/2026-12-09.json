@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-09",
+  "date": "2026-12-09",
+  "week": 20,
+  "weekTheme": "Finish the Year with Clarity",
+  "type": "TIP",
+  "hook": "4 things to clean up on your website before the new year — none of them require a redesign.",
+  "direction": "Angle: small, doable maintenance that makes a real difference. Cover: outdated event dates or deadlines still showing, homepage headline that no longer matches what you do, a contact form nobody checks, and a missing or broken call-to-action. Frame as stewardship of what you already built. Graphic: tip card as a numbered checklist, one item per row, plain and scannable.",
+  "facebook": {
+    "text": "4 things to clean up on your website before the new year — none of them require a redesign.\n\n1) Remove outdated event dates or expired deadlines still sitting on your pages.\n2) Reread your homepage headline. Does it still describe what you actually do?\n3) Check your contact form. Is someone actually receiving those submissions?\n4) Find your main call-to-action. Is it there? Does it work?\n\nYou already built something. These four checks are just good stewardship of it. An hour of attention now beats a full rebuild in February."
+  },
+  "instagram": {
+    "text": "4 things to clean up on your website before the new year — none of them require a redesign.\n\nNot a rebuild. Not a new theme. Just honest maintenance on what you already have.\n\nCheck the graphic. Work through the list. Your site will be in better shape by Thursday.",
+    "hashtags": [
+      "churchcommunications",
+      "nonprofitmarketing",
+      "christianbusiness",
+      "smallbusinessmarketing",
+      "ministrymarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "4 website fixes before the new year — no redesign needed. Outdated dates, a stale headline, an unchecked contact form, a broken CTA. An hour of honest maintenance beats a full rebuild. #smallbusinessmarketing"
+    ]
+  },
+  "image": {
+    "template": "tip-card",
+    "data": {
+      "eyebrow": "Finish the Year with Clarity",
+      "title": "4 Website Fixes Before the New Year",
+      "items": [
+        "1. Remove outdated event dates and deadlines",
+        "2. Rewrite a homepage headline that no longer fits",
+        "3. Confirm someone is checking your contact form",
+        "4. Find your call-to-action — and make sure it works"
+      ]
+    },
+    "alt": "A numbered tip card listing four simple website maintenance tasks to complete before the new year, on a plain background with one item per row.",
+    "files": [
+      "2026-12-09.jpg"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-06T19:09:24.244Z",
+    "model": "claude-sonnet-4-6",
+    "generator": "api"
+  }
+}

@@ -269,7 +269,52 @@
         "model": "claude-sonnet-4-6",
         "strategy_updated_at": "2026-11-27T20:36:39.739Z"
       }
+    },
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "weekday": "Mon",
+      "week": 20,
+      "weekTheme": "Finish the Year with Clarity",
+      "type": "WHY",
+      "hook": "The organizations that start January strong didn't wait for January. They got clear in December.",
+      "direction": "Angle: clarity is a prerequisite, not a resolution. Cover why the quiet end-of-year stretch is the best time to revisit your message — not because it's a trend but because the noise drops and you can actually think. Tie to stewardship: finishing well is part of the calling. Graphic: quote card with the hook as the pull quote, clean and unhurried.",
+      "planned": {
+        "at": "2026-12-06T19:09:00.790Z",
+        "model": "claude-sonnet-4-6",
+        "strategy_updated_at": "2026-12-04T20:14:34.630Z"
+      }
+    },
+    {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "weekday": "Wed",
+      "week": 20,
+      "weekTheme": "Finish the Year with Clarity",
+      "type": "TIP",
+      "hook": "4 things to clean up on your website before the new year — none of them require a redesign.",
+      "direction": "Angle: small, doable maintenance that makes a real difference. Cover: outdated event dates or deadlines still showing, homepage headline that no longer matches what you do, a contact form nobody checks, and a missing or broken call-to-action. Frame as stewardship of what you already built. Graphic: tip card as a numbered checklist, one item per row, plain and scannable.",
+      "planned": {
+        "at": "2026-12-06T19:09:00.790Z",
+        "model": "claude-sonnet-4-6",
+        "strategy_updated_at": "2026-12-04T20:14:34.630Z"
+      }
+    },
+    {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "weekday": "Fri",
+      "week": 20,
+      "weekTheme": "Finish the Year with Clarity",
+      "type": "POV",
+      "hook": "Most organizations treat December like a waiting room. The ones that don't show up in January already ahead.",
+      "direction": "Angle: contrarian take on the 'coast through December' instinct. Argue that December is when your audience is actually reflective and open — not checked out — and that organizations willing to speak clearly right now earn trust that carries into the new year. Not about hustle; about presence and faithfulness. Graphic: ig-native — short, punchy, like someone typed it straight into the app.",
+      "planned": {
+        "at": "2026-12-06T19:09:00.790Z",
+        "model": "claude-sonnet-4-6",
+        "strategy_updated_at": "2026-12-04T20:14:34.630Z"
+      }
     }
   ],
-  "updated_at": "2026-11-29T19:06:14.986Z"
+  "updated_at": "2026-12-06T19:09:00.791Z"
 }

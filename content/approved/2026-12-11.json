@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "week": 20,
+  "weekTheme": "Finish the Year with Clarity",
+  "type": "POV",
+  "hook": "Most organizations treat December like a waiting room. The ones that don't show up in January already ahead.",
+  "direction": "Angle: contrarian take on the 'coast through December' instinct. Argue that December is when your audience is actually reflective and open — not checked out — and that organizations willing to speak clearly right now earn trust that carries into the new year. Not about hustle; about presence and faithfulness. Graphic: ig-native — short, punchy, like someone typed it straight into the app.",
+  "facebook": {
+    "text": "Most organizations treat December like a waiting room. The ones that don't show up in January already ahead.\n\nHere's what's actually true: your audience is more reflective right now than at almost any other point in the year. They're thinking about what worked, what didn't, and who they trust going forward.\n\nShowing up clearly in December isn't about hustle. It's about faithfulness. The organizations that keep speaking, keep serving, keep being present, those are the ones people remember when January comes."
+  },
+  "instagram": {
+    "text": "Most organizations treat December like a waiting room.\n\nThe ones that don't show up in January already ahead.\n\nYour audience isn't checked out right now. They're reflective. They're paying attention to who stayed present and who went quiet.\n\nShowing up in December isn't about grinding through the holidays. It's about being faithful to the people you're here to serve, even when it would be easy to coast.\n\nThat kind of presence builds trust that carries.",
+    "hashtags": [
+      "churchcommunications",
+      "nonprofitleadership",
+      "ministrymarketing",
+      "faithbasedbusiness",
+      "contentmarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "December isn't a waiting room. Your audience is more reflective right now than almost any other time of year. Show up clearly and you'll carry that trust straight into January. #contentmarketing"
+    ]
+  },
+  "image": {
+    "template": "ig-native",
+    "data": {
+      "preset": "editorialSerif",
+      "text": "December isn't a waiting room.",
+      "sub": "Presence now builds trust for January."
+    },
+    "alt": "White card with editorial serif text reading 'December isn't a waiting room.' with a smaller line below: 'Presence now builds trust for January.'",
+    "files": [
+      "2026-12-11.jpg"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-06T19:09:50.019Z",
+    "model": "claude-sonnet-4-6",
+    "generator": "api"
+  }
+}

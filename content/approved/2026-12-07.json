@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "week": 20,
+  "weekTheme": "Finish the Year with Clarity",
+  "type": "WHY",
+  "hook": "The organizations that start January strong didn't wait for January. They got clear in December.",
+  "direction": "Angle: clarity is a prerequisite, not a resolution. Cover why the quiet end-of-year stretch is the best time to revisit your message — not because it's a trend but because the noise drops and you can actually think. Tie to stewardship: finishing well is part of the calling. Graphic: quote card with the hook as the pull quote, clean and unhurried.",
+  "facebook": {
+    "text": "The organizations that start January strong didn't wait for January. They got clear in December.\n\nMost people treat clarity like a resolution. Something to chase once the new year arrives. But clarity is a prerequisite. You need it before the plan, not after.\n\nThe end of December is actually the best time to revisit your message. The noise drops. The inbox slows. You can finally think. That quiet is a gift, and stewardship means using it well.\n\nFinishing the year with a clear sense of who you are and what you're saying — that's not a trend. That's faithfulness to the work."
+  },
+  "instagram": {
+    "text": "The organizations that start January strong didn't wait for January. They got clear in December.\n\nClarity isn't a resolution. It's a prerequisite.\n\nThe end of the year gets quiet. The noise drops, the inbox slows, and you can actually think. That's not a coincidence to ignore — it's the best window you'll get to sit with your message and ask whether it still says what you mean.\n\nFinishing well is part of the calling. Use the quiet.",
+    "hashtags": [
+      "ministrymarketing",
+      "nonprofitleadership",
+      "churchcommunications",
+      "faithbasedbusiness"
+    ]
+  },
+  "x": {
+    "posts": [
+      "The organizations that start January strong didn't wait for January. They got clear in December. Clarity is a prerequisite, not a resolution. The year-end quiet is the best window you'll get. Use it."
+    ]
+  },
+  "image": {
+    "template": "quote-card",
+    "data": {
+      "quote": "The organizations that start January strong didn't wait for January. They got clear in December.",
+      "attribution": null,
+      "eyebrow": "Finish the Year with Clarity"
+    },
+    "alt": "A clean, unhurried quote card displaying the text: 'The organizations that start January strong didn't wait for January. They got clear in December.' with the eyebrow label 'Finish the Year with Clarity.'",
+    "files": [
+      "2026-12-07.jpg"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-06T19:09:12.464Z",
+    "model": "claude-sonnet-4-6",
+    "generator": "api"
+  }
+}
