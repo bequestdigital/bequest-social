@@ -59,9 +59,29 @@
     ]
   },
   "meta": {
-    "status": "queued",
+    "status": "published",
     "generated_at": "2026-11-10T16:30:00.000Z",
     "generator": "hand-authored-local",
     "notes": "Poaster promo from HeyCatch deck reviewed 11/10/26 (6 of 20 ideas kept; people, political and remix cards rejected). Captions humanized; claims checked against content/poaster-facts.json. Second weekly Poaster slot per Alex 11/10 (post more). Rescheduled 11/17 -> 12/08 on 11/17/26: the 11/10 package was never committed or pushed, so it did not publish."
+  },
+  "results": {
+    "fb": {
+      "ok": true,
+      "id": "996611156867180_122135643885264758",
+      "at": "2026-12-08T06:03:07.973Z"
+    },
+    "ig": {
+      "ok": true,
+      "id": "18002174952013934",
+      "at": "2026-12-08T06:03:49.101Z"
+    },
+    "x": {
+      "ok": true,
+      "id": "2130181545205854396",
+      "thread_ids": [
+        "2130181545205854396"
+      ],
+      "at": "2026-12-08T06:03:52.221Z"
+    }
   }
 }
