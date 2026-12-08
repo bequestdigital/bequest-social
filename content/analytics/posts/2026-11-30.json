@@ -9,7 +9,7 @@
   "published_at": "2026-11-30T17:45:31.186Z",
   "channels": {
     "fb": {
-      "error": "Graph GET /1683446640090668: {\"message\":\"(#100) Tried accessing nonexisting field (shares)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZjw5wrSH02EXDFbOKtAHeV\"}"
+      "error": "Graph GET /1683446640090668: {\"message\":\"(#100) Tried accessing nonexisting field (shares)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQuRDMDfVfYC0AvFUPexffw\"}"
     },
     "ig": {
       "permalink": "https://www.instagram.com/reel/DgX-Os-Brt7/",
@@ -32,7 +32,7 @@
       "quotes": 1,
       "bookmarks": 2,
       "engagement": 16,
-      "impressions": 1068,
+      "impressions": 1090,
       "clicks": 26
     }
   },
@@ -94,9 +94,38 @@
           "clicks": 26
         }
       }
+    },
+    {
+      "at": "2026-12-08T22:58:48.283Z",
+      "age_days": 8,
+      "channels": {
+        "fb": {
+          "error": true
+        },
+        "ig": {
+          "likes": 1,
+          "comments": 0,
+          "saved": 1,
+          "shares": 0,
+          "engagement": 2,
+          "reach": 11,
+          "views": 13,
+          "total_interactions": 2
+        },
+        "x": {
+          "likes": 10,
+          "reposts": 3,
+          "replies": 0,
+          "quotes": 1,
+          "bookmarks": 2,
+          "engagement": 16,
+          "impressions": 1090,
+          "clicks": 26
+        }
+      }
     }
   ],
-  "fetched_at": "2026-12-04T20:14:23.064Z",
-  "age_days_at_fetch": 4,
+  "fetched_at": "2026-12-08T22:58:48.283Z",
+  "age_days_at_fetch": 8,
   "matured": true
 }

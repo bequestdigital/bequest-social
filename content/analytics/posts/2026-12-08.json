@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-08",
+  "type": "POASTER",
+  "template": "carousel",
+  "weekday": 2,
+  "hook": "don't sign up until it earns it",
+  "week_theme": "Meet Poaster",
+  "image_count": 5,
+  "published_at": "2026-12-08T06:03:07.973Z",
+  "channels": {
+    "fb": {
+      "permalink": "https://www.facebook.com/122131559427264758/posts/122135643885264758",
+      "created_time": "2026-12-08T06:03:04+0000",
+      "reactions": 1,
+      "comments": 0,
+      "shares": 1,
+      "engagement": 2,
+      "views": 2,
+      "reach": 1,
+      "clicks": 0
+    },
+    "ig": {
+      "permalink": "https://www.instagram.com/p/DgrUP-LDMJ7/",
+      "created_time": "2026-12-08T06:03:44+0000",
+      "media_type": "CAROUSEL_ALBUM",
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "engagement": 0,
+      "reach": 0,
+      "views": 0,
+      "total_interactions": 0
+    },
+    "x": {
+      "created_time": "2026-12-08T06:03:51.000Z",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "engagement": 0,
+      "impressions": 0,
+      "clicks": null
+    }
+  },
+  "snapshots": [
+    {
+      "at": "2026-12-08T22:58:52.784Z",
+      "age_days": 0,
+      "channels": {
+        "fb": {
+          "reactions": 1,
+          "comments": 0,
+          "shares": 1,
+          "engagement": 2,
+          "views": 2,
+          "reach": 1,
+          "clicks": 0
+        },
+        "ig": {
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "engagement": 0,
+          "reach": 0,
+          "views": 0,
+          "total_interactions": 0
+        },
+        "x": {
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "engagement": 0,
+          "impressions": 0,
+          "clicks": null
+        }
+      }
+    }
+  ],
+  "fetched_at": "2026-12-08T22:58:52.784Z",
+  "age_days_at_fetch": 0,
+  "matured": false
+}
