@@ -1,0 +1,25 @@
+{
+  "_source": "mybequestdigital.com Game Plan Session (src/lib/scorecard.ts GAME_PLAN + /game-plan page) and Stripe payment link plink_1UdUCLJ3MX4WtKQqzPiYRCIH ($329 one-time), verified 2026-12-11. Update this file if the price or terms change; generate.js rejects any GAMEPLAN figure that is not in allowed_figures.",
+  "product": "Game Plan Session",
+  "owner": "A one-time paid session from Bequest Digital.",
+  "url": "https://mybequestdigital.com/game-plan",
+  "url_text": "mybequestdigital.com/game-plan",
+  "what_it_is": "A 90-minute working call with Alex or Tyler plus a written 90-day marketing plan built from the free Built to Last Scorecard. One-time fee, no retainer.",
+  "claims": [
+    "A 90-minute working call with Alex or Tyler.",
+    "You leave with a written 90-day marketing plan you can run yourself.",
+    "The plan is built from your Built to Last Scorecard results. The scorecard is free and has 24 questions (mybequestdigital.com/scorecard).",
+    "$329, one time. No retainer, no monthly contract.",
+    "If you start a monthly plan within 60 days, what you paid is credited toward it.",
+    "Pay through Stripe, then pick a time on the calendar right away.",
+    "Made for people who are just getting started, run marketing as a side project, or would rather do it themselves and want to know what to do first.",
+    "Not sure yet? The free scorecard or a free 20-minute call (mybequestdigital.com/scheduling) are the other ways in."
+  ],
+  "allowed_figures": ["$329"],
+  "never_claim": [
+    "Any other price, discount or promo code (the Eschatology Matters listener rate is private to that audience).",
+    "Client results, testimonials, revenue or growth figures from past sessions (none are cleared for publication).",
+    "A turnaround time for the written plan, a guarantee, or a refund policy (none is set).",
+    "That the session is free."
+  ]
+}

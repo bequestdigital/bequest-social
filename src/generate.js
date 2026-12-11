@@ -137,7 +137,7 @@ export function validatePackage(pkg, entry) {
       // Same discipline as stat-card: numbers on a graphic need evidence.
       // POASTER posts carry their own verified source (poaster-facts.json);
       // the figure-allowlist check below still constrains the values.
-      if (entry?.date && !readEvidence(entry.date) && !(entry?.type === 'POASTER' && readPoasterFacts()) && /[%$]|\b\d+(\.\d+)?x\b/.test(`${data.text} ${data.sub || ''}`)) {
+      if (entry?.date && !readEvidence(entry.date) && !(PROMO_FACTS[entry?.type] && PROMO_FACTS[entry.type].read()) && /[%$]|\b\d+(\.\d+)?x\b/.test(`${data.text} ${data.sub || ''}`)) {
         errors.push('ig-native graphic contains a figure but the date has no evidence file');
       }
     }
@@ -192,10 +192,12 @@ export function validatePackage(pkg, entry) {
   // dollar figure or percentage on any surface must appear in its
   // allowed_figures, and the copy has to name poaster.co (a product post that
   // never says where to find the product is a wasted slot).
-  if (entry?.type === 'POASTER') {
-    const facts = readPoasterFacts();
+  // GAMEPLAN posts get the same check against content/gameplan-facts.json.
+  const promo = PROMO_FACTS[entry?.type];
+  if (promo) {
+    const facts = promo.read();
     if (!facts) {
-      errors.push('POASTER post but content/poaster-facts.json is missing');
+      errors.push(`${entry.type} post but content/${promo.file} is missing`);
     } else {
       const allowed = new Set((facts.allowed_figures || []).map(String));
       const surfaces = [
@@ -207,12 +209,12 @@ export function validatePackage(pkg, entry) {
       for (const [where, text] of surfaces) {
         for (const m of String(text || '').matchAll(/\$\s?\d+(?:\.\d+)?|\b\d+(?:\.\d+)?\s?%/g)) {
           if (!allowed.has(m[0].replace(/\s/g, ''))) {
-            errors.push(`POASTER figure "${m[0]}" in ${where} is not in poaster-facts.json allowed_figures`);
+            errors.push(`${entry.type} figure "${m[0]}" in ${where} is not in ${promo.file} allowed_figures`);
           }
         }
       }
       for (const [where, text] of [['facebook', pkg?.facebook?.text], ['instagram', pkg?.instagram?.text]]) {
-        if (text && !/poaster\.co/i.test(text)) errors.push(`${where} text must name poaster.co`);
+        if (text && !promo.must.test(text)) errors.push(`${where} text must name ${promo.name}`);
       }
     }
   }
@@ -244,6 +246,23 @@ export const POASTER_FACTS_FILE = path.join(CONTENT, 'poaster-facts.json');
 export function readPoasterFacts() {
   return fs.existsSync(POASTER_FACTS_FILE) ? readJSON(POASTER_FACTS_FILE) : null;
 }
+
+// ---- Game Plan Session facts ----
+// GAMEPLAN posts promote the one-time paid planning call on
+// mybequestdigital.com/game-plan. Same discipline as POASTER: claims and
+// figures come only from this file.
+export const GAMEPLAN_FACTS_FILE = path.join(CONTENT, 'gameplan-facts.json');
+
+export function readGamePlanFacts() {
+  return fs.existsSync(GAMEPLAN_FACTS_FILE) ? readJSON(GAMEPLAN_FACTS_FILE) : null;
+}
+
+// Promo types → their facts file, the address every FB/IG caption must name,
+// and the label used in errors.
+const PROMO_FACTS = {
+  POASTER: { read: () => readPoasterFacts(), must: /poaster\.co/i, name: 'poaster.co', file: 'poaster-facts.json' },
+  GAMEPLAN: { read: () => readGamePlanFacts(), must: /mybequestdigital\.com\/game-plan/i, name: 'mybequestdigital.com/game-plan', file: 'gameplan-facts.json' },
+};
 
 // ---- performance strategy ----
 // Written by src/strategy.js from the Tue/Fri analytics run. Optional: a repo
@@ -291,7 +310,11 @@ ${JSON.stringify(
   if (poasterFacts) {
     user += `\n\nThis is a POASTER product post: it promotes Poaster (poaster.co), the social-graphics tool Bequest Digital built and sells. Write it the way Bequest talks: plainly, as a tool we built because our own client work needed it. The Facebook and Instagram text must each name poaster.co (Instagram captions cannot carry links, so write the address out). Every product claim, price and figure must come from this verified facts object word-for-word; do not add, round or infer anything else, and client results, statistics and percentages stay off-limits (this is a product post, not a PROOF post):\n${JSON.stringify(poasterFacts, null, 2)}`;
   }
-  if (!evidence && !poasterFacts) {
+  const gamePlanFacts = entry.type === 'GAMEPLAN' ? readGamePlanFacts() : null;
+  if (gamePlanFacts) {
+    user += `\n\nThis is a GAMEPLAN service post: it invites the reader to book a Game Plan Session at mybequestdigital.com/game-plan, Bequest Digital's one-time paid planning call. Write it the way Bequest talks: plainly, starting from the reader's situation, with the session as the obvious next step, not a sales pitch. The Facebook and Instagram text must each name mybequestdigital.com/game-plan (Instagram captions cannot carry links, so write the address out). Every claim, price and figure must come from this verified facts object word-for-word; do not add, round or infer anything else, and never claim results, testimonials, a turnaround time or a guarantee:\n${JSON.stringify(gamePlanFacts, null, 2)}`;
+  }
+  if (!evidence && !poasterFacts && !gamePlanFacts) {
     user += `\n\nThis date has no verified evidence file: do not choose the stat-card template, do not put any figure on an ig-native graphic, and do not state any statistic, percentage, dollar figure, study or client result.`;
   }
   if (evidence) {
