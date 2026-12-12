@@ -1,16 +1,16 @@
 {
-  "at": "2026-12-08T22:58:56.686Z",
-  "posts_checked": 2,
+  "at": "2026-12-12T04:59:41.756Z",
+  "posts_checked": 1,
   "channels": {
     "fb": {
-      "ok": 2,
+      "ok": 1,
       "permission": 0,
       "other": 0
     },
     "fb_insights": {
       "ok": 0,
       "permission": 0,
-      "other": 2
+      "other": 1
     },
     "ig": {
       "ok": 0,

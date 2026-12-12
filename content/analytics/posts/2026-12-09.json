@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-09",
+  "type": "TIP",
+  "template": "tip-card",
+  "weekday": 3,
+  "hook": "4 things to clean up on your website before the new year — none of them require a redesign.",
+  "week_theme": "Finish the Year with Clarity",
+  "image_count": 1,
+  "published_at": "2026-12-10T04:43:48.819Z",
+  "channels": {
+    "fb": {
+      "permalink": "https://www.facebook.com/122131559427264758/posts/122135780679264758",
+      "created_time": "2026-12-10T04:43:45+0000",
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0,
+      "views": 2,
+      "reach": 2,
+      "clicks": 0
+    },
+    "ig": {
+      "permalink": "https://www.instagram.com/p/DgwUtesmmh7/",
+      "created_time": "2026-12-10T04:43:54+0000",
+      "media_type": "IMAGE",
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "engagement": 0,
+      "reach": 1,
+      "views": 6,
+      "total_interactions": 0
+    },
+    "x": {
+      "created_time": "2026-12-10T04:43:57.000Z",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "engagement": 0,
+      "impressions": 3,
+      "clicks": null
+    }
+  },
+  "snapshots": [
+    {
+      "at": "2026-12-12T04:59:35.367Z",
+      "age_days": 2,
+      "channels": {
+        "fb": {
+          "reactions": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "views": 2,
+          "reach": 2,
+          "clicks": 0
+        },
+        "ig": {
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "engagement": 0,
+          "reach": 1,
+          "views": 6,
+          "total_interactions": 0
+        },
+        "x": {
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "engagement": 0,
+          "impressions": 3,
+          "clicks": null
+        }
+      }
+    }
+  ],
+  "fetched_at": "2026-12-12T04:59:35.367Z",
+  "age_days_at_fetch": 2,
+  "matured": false
+}
