@@ -1,0 +1,44 @@
+{
+  "id": "2027-02-19",
+  "date": "2027-02-19",
+  "weekday": "Fri",
+  "weekTheme": "Getting Found",
+  "type": "POV",
+  "hook": "A quick test for any pastor or church staff: stand in your church parking lot, open Google on your phone and search \"church near me.\"",
+  "direction": "Hand-written ig-native post for churches and ministries.",
+  "facebook": {
+    "text": "A quick test for any pastor or church staff: stand in your church parking lot, open Google on your phone and search \"church near me.\"\n\nAre you on the map? Is the listing yours, with the right name and photos? If not, someone visiting from down the street might never find you.\n\nOur free scorecard shows where your church is easy to find and where it isn't: mybequestdigital.com/scorecard"
+  },
+  "instagram": {
+    "text": "A quick test for any pastor or church staff: stand in your church parking lot, open Google on your phone and search \"church near me.\"\n\nAre you on the map? Is the listing yours, with the right name and photos?\n\nFree scorecard: mybequestdigital.com/scorecard",
+    "hashtags": [
+      "churchcommunications",
+      "localseo",
+      "churchgrowth"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Pastors: stand in your parking lot and search \"church near me.\" Are you on the map, with the right name and photos? https://mybequestdigital.com/scorecard"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:37.035Z",
+    "generator": "hand-authored-local",
+    "reader": "church",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "ig-native",
+    "data": {
+      "preset": "whitePanel",
+      "text": "search \"church near me\" from your own parking lot",
+      "sub": "are you on the map?"
+    },
+    "alt": "Chat-style text card: 'search \"church near me\" from your own parking lot' and 'are you on the map?'.",
+    "files": [
+      "2027-02-19.jpg"
+    ]
+  }
+}

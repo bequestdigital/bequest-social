@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "weekday": "Mon",
+  "weekTheme": "Closing Out the Year",
+  "type": "TIP",
+  "hook": "Quick one before Christmas: put your holiday hours on Google.",
+  "direction": "Hand-written ugc-photo post for small businesses.",
+  "facebook": {
+    "text": "Quick one before Christmas: put your holiday hours on Google.\n\nIn your Google Business Profile, look for special hours and add Christmas Eve, Christmas Day and New Year's Day.\n\nPeople check Google before they get in the car. If it says you're open and you're not, that's the review you'll be reading in January."
+  },
+  "instagram": {
+    "text": "Quick one before Christmas: put your holiday hours on Google.\n\nIn your Google Business Profile, look for special hours and add Christmas Eve, Christmas Day and New Year's Day.\n\nPeople check Google before they get in the car. If it says you're open and you're not, that's the review you'll be reading in January.",
+    "hashtags": [
+      "smallbusinesstips",
+      "googlebusinessprofile",
+      "localbusiness"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Before Christmas: add special hours to your Google Business Profile for Christmas Eve, Christmas Day and New Year's Day. People check Google before they drive over."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:18.818Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B15",
+        "photographer": "Tim Mossholder",
+        "unsplash_url": "https://unsplash.com/photos/75snpx22L1g",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-photo",
+    "data": {
+      "slides": [
+        {
+          "text": "are your holiday hours on google? people check before they drive over",
+          "photo": "B15"
+        }
+      ]
+    },
+    "alt": "A 'Come in, we're open' sign hanging in a shop window, with the text 'are your holiday hours on google? people check before they drive over'.",
+    "files": [
+      "2026-12-21.jpg"
+    ]
+  }
+}

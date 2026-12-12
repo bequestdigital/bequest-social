@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "weekday": "Wed",
+  "weekTheme": "Closing Out the Year",
+  "type": "GAMEPLAN",
+  "hook": "Most of the owners we talk to have a plan for January. It lives in their head.",
+  "direction": "Hand-written ugc-photo post for small businesses.",
+  "facebook": {
+    "text": "Most of the owners we talk to have a plan for January. It lives in their head.\n\nThe trouble with a plan in your head is that it changes every time a customer calls. By February it's whatever felt urgent that week.\n\nThat's why we offer the Game Plan Session. It's a 90-minute working call with Alex or Tyler, and you leave with a written 90-day marketing plan you can run yourself. $329, one time, no retainer.\n\nmybequestdigital.com/game-plan"
+  },
+  "instagram": {
+    "text": "Most of the owners we talk to have a plan for January. It lives in their head.\n\nThe trouble is that it changes every time a customer calls. By February it's whatever felt urgent that week.\n\nThe Game Plan Session is a 90-minute working call with Alex or Tyler. You leave with a written 90-day marketing plan you can run yourself. $329, one time, no retainer.\n\nmybequestdigital.com/game-plan",
+    "hashtags": [
+      "smallbusinessowner",
+      "marketingplan",
+      "smallbusinessmarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Most owners have a January plan. It lives in their head, and it changes every time the phone rings. The Game Plan Session: 90 minutes with Alex or Tyler, a written 90-day plan, $329 one time. https://mybequestdigital.com/game-plan"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:18.643Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B07",
+        "photographer": "Kit",
+        "unsplash_url": "https://unsplash.com/photos/BPZ1huYak7c",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-photo",
+    "data": {
+      "slides": [
+        {
+          "text": "january plans are easier to keep when they're written down",
+          "photo": "B07"
+        }
+      ]
+    },
+    "alt": "A man at a wooden desk writing in a notebook beside an open laptop, with the text 'january plans are easier to keep when they're written down'.",
+    "files": [
+      "2026-12-16.jpg"
+    ]
+  }
+}

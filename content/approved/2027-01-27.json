@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-27",
+  "date": "2027-01-27",
+  "weekday": "Wed",
+  "weekTheme": "Plan the Year",
+  "type": "GAMEPLAN",
+  "hook": "Most church calendars for 2027 are set by now. The plan for telling people about any of it usually isn't.",
+  "direction": "Hand-written ugc-photo post for churches and ministries.",
+  "facebook": {
+    "text": "Most church calendars for 2027 are set by now. The plan for telling people about any of it usually isn't.\n\nIf that's your church, the Game Plan Session might help. You meet with Alex or Tyler for 90 minutes and leave with a written 90-day plan you can hand to a staff member or volunteer. It's $329, one time, no retainer.\n\nmybequestdigital.com/game-plan"
+  },
+  "instagram": {
+    "text": "Most church calendars for 2027 are set by now. The plan for telling people about any of it usually isn't.\n\nThe Game Plan Session: 90 minutes with Alex or Tyler, and you leave with a written 90-day plan a staff member or volunteer can run. $329, one time, no retainer.\n\nmybequestdigital.com/game-plan",
+    "hashtags": [
+      "churchcommunications",
+      "churchleadership",
+      "ministry"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Your 2027 church calendar is set. Is the plan for telling people about it? Game Plan Session: 90 minutes, a written 90-day plan, $329 one time. https://mybequestdigital.com/game-plan"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:30.462Z",
+    "generator": "hand-authored-local",
+    "reader": "church",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B34",
+        "photographer": "Jud Mackrill",
+        "unsplash_url": "https://unsplash.com/photos/qnt9iigV444",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-photo",
+    "data": {
+      "slides": [
+        {
+          "text": "the church calendar is set. the plan for telling people about it isn't.",
+          "photo": "B34"
+        }
+      ]
+    },
+    "alt": "A smiling man working on a laptop, with the text 'the church calendar is set. the plan for telling people about it isn't.'",
+    "files": [
+      "2027-01-27.jpg"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2027-01-29",
+  "date": "2027-01-29",
+  "weekday": "Fri",
+  "weekTheme": "Plan the Year",
+  "type": "TIP",
+  "hook": "A monthly marketing check takes about 20 minutes and a notebook.",
+  "direction": "Hand-written branded post for small businesses.",
+  "facebook": {
+    "text": "A monthly marketing check takes about 20 minutes and a notebook.\n\nOn the first Monday of the month, write down these four things and compare them with last month. After a few months the pattern shows up on its own.\n\nWant a starting point? Take the free scorecard: mybequestdigital.com/scorecard"
+  },
+  "instagram": {
+    "text": "A monthly marketing check takes about 20 minutes and a notebook.\n\nOn the first Monday of the month, write down these four things and compare them with last month. After a few months the pattern shows up on its own.\n\nFree scorecard: mybequestdigital.com/scorecard",
+    "hashtags": [
+      "smallbusinessowner",
+      "marketingtips",
+      "smallbusinessmarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "A monthly marketing check: new inquiries, where they found you, new Google reviews, contact page visits. 20 minutes on the first Monday. https://mybequestdigital.com/scorecard"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:30.549Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "tip-card",
+    "data": {
+      "eyebrow": "First Monday of the month",
+      "title": "A 20-minute monthly marketing check",
+      "items": [
+        "How many new people contacted you",
+        "Where they said they found you",
+        "Your newest Google reviews",
+        "Visits to your contact page"
+      ]
+    },
+    "alt": "Bequest Digital card titled 'A 20-minute monthly marketing check' with four things to write down each month.",
+    "files": [
+      "2027-01-29.jpg"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "2027-02-16",
+  "date": "2027-02-16",
+  "weekday": "Tue",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "Poaster Solo is $19/mo, or $15/mo billed annually ($180/yr).",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "Poaster Solo is $19/mo, or $15/mo billed annually ($180/yr).\n\nIt comes with a 14-day free trial, you can cancel anytime, and you don't need a credit card to start.\n\npoaster.co"
+  },
+  "instagram": {
+    "text": "Poaster Solo is $19/mo, or $15/mo billed annually ($180/yr).\n\n14-day free trial, cancel anytime, and no credit card to start.\n\npoaster.co",
+    "hashtags": [
+      "marketingtools",
+      "smallbusinesstools",
+      "socialmediamarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Poaster Solo: $19/mo, or $15/mo billed annually. 14-day free trial, no credit card to start. https://poaster.co"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:46.056Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "P64",
+        "photographer": "Vitaly Gariev",
+        "unsplash_url": "https://unsplash.com/photos/xngIdNiVq9w",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P65",
+        "photographer": "Roman Bozhko",
+        "unsplash_url": "https://unsplash.com/photos/PypjzKTUqLo",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P66",
+        "photographer": "Marissa Grootes",
+        "unsplash_url": "https://unsplash.com/photos/ck0i9Dnjtj0",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P67",
+        "photographer": "Justin Morgan",
+        "unsplash_url": "https://unsplash.com/photos/hhuGyL3OJOE",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "poaster solo is $19 a month",
+          "photo": "P64"
+        },
+        {
+          "text": "or $15 a month billed yearly",
+          "photo": "P65"
+        },
+        {
+          "text": "14-day free trial",
+          "photo": "P66"
+        },
+        {
+          "text": "no credit card to start",
+          "photo": "P67"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel with text about the Poaster Solo plan price and free trial.",
+    "files": [
+      "2027-02-16-1.jpg",
+      "2027-02-16-2.jpg",
+      "2027-02-16-3.jpg",
+      "2027-02-16-4.jpg"
+    ]
+  }
+}

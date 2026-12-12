@@ -314,7 +314,335 @@
         "model": "claude-sonnet-4-6",
         "strategy_updated_at": "2026-12-04T20:14:34.630Z"
       }
+    },
+    {
+      "id": "2026-12-14",
+      "date": "2026-12-14",
+      "type": "TIP",
+      "weekTheme": "Closing Out the Year",
+      "hook": "Before you close the books on 2026, write down where your customers came from.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "type": "GAMEPLAN",
+      "weekTheme": "Closing Out the Year",
+      "hook": "Most of the owners we talk to have a plan for January. It lives in their head.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "type": "POV",
+      "weekTheme": "Closing Out the Year",
+      "hook": "Someone is Googling your Christmas Eve service time right now.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Fri"
+    },
+    {
+      "id": "2026-12-21",
+      "date": "2026-12-21",
+      "type": "TIP",
+      "weekTheme": "Closing Out the Year",
+      "hook": "Quick one before Christmas: put your holiday hours on Google.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2026-12-23",
+      "date": "2026-12-23",
+      "type": "ASK",
+      "weekTheme": "Closing Out the Year",
+      "hook": "Business owners: looking back at this year, what's one thing you'd change about how you marketed your business?",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2026-12-25",
+      "date": "2026-12-25",
+      "type": "OFF",
+      "weekTheme": "Meet Poaster",
+      "hook": "",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true
+    },
+    {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "type": "TIP",
+      "weekTheme": "Closing Out the Year",
+      "hook": "A lot of people walked into a church for the first time this Christmas. Many of them won't hear from that church again.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "type": "TIP",
+      "weekTheme": "Closing Out the Year",
+      "hook": "January fills up fast. If marketing isn't on the calendar, it gets done at 9 p.m. or not at all.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "type": "WHY",
+      "weekTheme": "A New Year",
+      "hook": "Happy New Year from Alex and Tyler at Bequest Digital.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Fri"
+    },
+    {
+      "id": "2027-01-04",
+      "date": "2027-01-04",
+      "type": "TIP",
+      "weekTheme": "Plan the Year",
+      "hook": "Stop writing marketing plans nobody reads.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2027-01-06",
+      "date": "2027-01-06",
+      "type": "GAMEPLAN",
+      "weekTheme": "Plan the Year",
+      "hook": "Plenty of small businesses and churches don't need an agency yet. They need a clear plan and a little confidence to run it.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2027-01-08",
+      "date": "2027-01-08",
+      "type": "TIP",
+      "weekTheme": "Plan the Year",
+      "hook": "Marketing gets easier when the big dates are on the calendar in January.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Fri"
+    },
+    {
+      "id": "2027-01-11",
+      "date": "2027-01-11",
+      "type": "POV",
+      "weekTheme": "Plan the Year",
+      "hook": "Most planning is about what to add. We'd start with what to stop.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2027-01-13",
+      "date": "2027-01-13",
+      "type": "POV",
+      "weekTheme": "Plan the Year",
+      "hook": "Some marketing work feels productive and doesn't move much. Some of it is boring and brings in customers every week.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2027-01-15",
+      "date": "2027-01-15",
+      "type": "POV",
+      "weekTheme": "Plan the Year",
+      "hook": "It's January 15. Does your website still show holiday hours or a Christmas sale?",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Fri"
+    },
+    {
+      "id": "2027-01-18",
+      "date": "2027-01-18",
+      "type": "PROOF",
+      "weekTheme": "Plan the Year",
+      "hook": "We love hearing this from a pastor.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2027-01-20",
+      "date": "2027-01-20",
+      "type": "TIP",
+      "weekTheme": "Plan the Year",
+      "hook": "If you track one marketing number this year, make it this one: how many new people contacted you this month.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2027-01-22",
+      "date": "2027-01-22",
+      "type": "OFF",
+      "weekTheme": "Plan the Year",
+      "hook": "",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true
+    },
+    {
+      "id": "2027-01-25",
+      "date": "2027-01-25",
+      "type": "POV",
+      "weekTheme": "Plan the Year",
+      "hook": "Pick one marketing channel and show up there every week. That will usually beat four channels you check once a month.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2027-01-27",
+      "date": "2027-01-27",
+      "type": "GAMEPLAN",
+      "weekTheme": "Plan the Year",
+      "hook": "Most church calendars for 2027 are set by now. The plan for telling people about any of it usually isn't.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2027-01-29",
+      "date": "2027-01-29",
+      "type": "TIP",
+      "weekTheme": "Plan the Year",
+      "hook": "A monthly marketing check takes about 20 minutes and a notebook.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Fri"
+    },
+    {
+      "id": "2027-02-01",
+      "date": "2027-02-01",
+      "type": "POV",
+      "weekTheme": "Getting Found",
+      "hook": "Try this today. Grab your phone, open a private browser tab, and search for what you do plus your town. Skip your business name and type what a stranger would type.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2027-02-03",
+      "date": "2027-02-03",
+      "type": "TIP",
+      "weekTheme": "Getting Found",
+      "hook": "When someone searches for what you sell plus \"near me,\" Google shows a map and a few listings before any website. Your Google Business Profile is that listing, and it's free.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2027-02-05",
+      "date": "2027-02-05",
+      "type": "TIP",
+      "weekTheme": "Getting Found",
+      "hook": "The best time to ask for a Google review is right after a customer thanks you.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Fri"
+    },
+    {
+      "id": "2027-02-08",
+      "date": "2027-02-08",
+      "type": "TIP",
+      "weekTheme": "Getting Found",
+      "hook": "A lot of people will find your business on their phone first, usually while they're in the middle of something else.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2027-02-10",
+      "date": "2027-02-10",
+      "type": "POV",
+      "weekTheme": "Getting Found",
+      "hook": "Plenty of families look up a church on Google before they visit for the first time, and your reviews are right there on the listing.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2027-02-12",
+      "date": "2027-02-12",
+      "type": "TIP",
+      "weekTheme": "Getting Found",
+      "hook": "Reply to every Google review, including the bad ones.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Fri"
+    },
+    {
+      "id": "2027-02-15",
+      "date": "2027-02-15",
+      "type": "PROOF",
+      "weekTheme": "Getting Found",
+      "hook": "Every project we take on starts with listening. Here's what Carolyn, a small business owner, said about working with us:",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2027-02-17",
+      "date": "2027-02-17",
+      "type": "GAMEPLAN",
+      "weekTheme": "Getting Found",
+      "hook": "If you'd like a plan on paper before spring gets busy, this is a good month to do it.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2027-02-19",
+      "date": "2027-02-19",
+      "type": "POV",
+      "weekTheme": "Getting Found",
+      "hook": "A quick test for any pastor or church staff: stand in your church parking lot, open Google on your phone and search \"church near me.\"",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Fri"
+    },
+    {
+      "id": "2027-02-22",
+      "date": "2027-02-22",
+      "type": "TIP",
+      "weekTheme": "Getting Found",
+      "hook": "Spring is the busy season for a lot of local businesses. The work you do now on Google, your website and your reviews is what pays off when the phone starts ringing.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Mon"
+    },
+    {
+      "id": "2027-02-24",
+      "date": "2027-02-24",
+      "type": "TIP",
+      "weekTheme": "Getting Found",
+      "hook": "Google and your customers want the same thing from your homepage: a fast, plain answer to \"what do you do, and where?\"",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Wed"
+    },
+    {
+      "id": "2027-02-26",
+      "date": "2027-02-26",
+      "type": "TIP",
+      "weekTheme": "Getting Found",
+      "hook": "Easter is a month away, on March 28. This is a good week to make sure Google has your Easter service times.",
+      "direction": "Hand-written batch (see content/approved).",
+      "handwritten": true,
+      "weekday": "Fri"
     }
   ],
-  "updated_at": "2026-12-06T19:09:00.791Z"
+  "updated_at": "2026-12-12T20:58:06.189Z"
 }

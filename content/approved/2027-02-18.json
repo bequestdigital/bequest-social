@@ -1,0 +1,88 @@
+{
+  "id": "2027-02-18",
+  "date": "2027-02-18",
+  "weekday": "Thu",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "No designer on staff? That's fine.",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "No designer on staff? That's fine.\n\nPaste a link into Poaster and get on-brand social graphics in seconds. It pulls your colors, fonts and logo from your website.\n\nTry 3 free downloads at poaster.co. No account or card needed."
+  },
+  "instagram": {
+    "text": "No designer on staff? That's fine.\n\nPaste a link into Poaster and get on-brand social graphics in seconds. It pulls your colors, fonts and logo from your website.\n\nTry 3 free downloads at poaster.co.",
+    "hashtags": [
+      "smallbusinessmarketing",
+      "marketingtools",
+      "diymarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "No designer on staff? Paste a link into Poaster and get on-brand social graphics in seconds. 3 free downloads, no account needed: https://poaster.co/try"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:46.395Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B22",
+        "photographer": "Justin Morgan",
+        "unsplash_url": "https://unsplash.com/photos/-q_lg2uUTjk",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "B33",
+        "photographer": "Bench Accounting",
+        "unsplash_url": "https://unsplash.com/photos/C3V88BOoRoM",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "B20",
+        "photographer": "Chris Spiegl",
+        "unsplash_url": "https://unsplash.com/photos/CSJPm2POibQ",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "B25",
+        "photographer": "Thom Holmes",
+        "unsplash_url": "https://unsplash.com/photos/J2e34-1CVVs",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "no designer on staff?",
+          "photo": "B22"
+        },
+        {
+          "text": "that's fine",
+          "photo": "B33"
+        },
+        {
+          "text": "paste a link",
+          "photo": "B20"
+        },
+        {
+          "text": "get on-brand graphics in seconds",
+          "photo": "B25"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel with text: no designer on staff, that's fine, paste a link, get on-brand graphics in seconds.",
+    "files": [
+      "2027-02-18-1.jpg",
+      "2027-02-18-2.jpg",
+      "2027-02-18-3.jpg",
+      "2027-02-18-4.jpg"
+    ]
+  }
+}

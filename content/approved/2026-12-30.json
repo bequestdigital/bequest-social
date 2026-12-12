@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "weekday": "Wed",
+  "weekTheme": "Closing Out the Year",
+  "type": "TIP",
+  "hook": "January fills up fast. If marketing isn't on the calendar, it gets done at 9 p.m. or not at all.",
+  "direction": "Hand-written ugc-photo post for small businesses.",
+  "facebook": {
+    "text": "January fills up fast. If marketing isn't on the calendar, it gets done at 9 p.m. or not at all.\n\nBlock one hour a week now. Same day, same time. Use it for whatever brings in customers for you, whether that's email, Google or posting.\n\nNot sure which one that is? Our free scorecard shows you where you're weakest: mybequestdigital.com/scorecard"
+  },
+  "instagram": {
+    "text": "January fills up fast. If marketing isn't on the calendar, it gets done at 9 p.m. or not at all.\n\nBlock one hour a week now. Same day, same time. Use it for whatever brings in customers for you.\n\nNot sure which one that is? Our free scorecard shows you where you're weakest: mybequestdigital.com/scorecard",
+    "hashtags": [
+      "smallbusinessowner",
+      "timemanagement",
+      "smallbusinessmarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "January fills up fast. Block one hour a week for marketing now, same day and time, before it gets crowded out. Not sure what to spend it on? https://mybequestdigital.com/scorecard"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:18.900Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B10",
+        "photographer": "Eric Rothermel",
+        "unsplash_url": "https://unsplash.com/photos/FoKO4DpXamQ",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-photo",
+    "data": {
+      "slides": [
+        {
+          "text": "block one hour a week for marketing before january fills up",
+          "photo": "B10"
+        }
+      ]
+    },
+    "alt": "An open monthly planner on a desk, with the text 'block one hour a week for marketing before january fills up'.",
+    "files": [
+      "2026-12-30.jpg"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "2027-02-09",
+  "date": "2027-02-09",
+  "weekday": "Tue",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "If you run social for a bunch of clients, Poaster keeps each client's brand in its own kit.",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "If you run social for a bunch of clients, Poaster keeps each client's brand in its own kit.\n\nPick the kit, paste the link, and the post comes out in that client's colors, fonts and logo.\n\nThe Agency plan is $49/mo, or $39/mo billed annually, with a 14-day free trial. poaster.co"
+  },
+  "instagram": {
+    "text": "If you run social for a bunch of clients, Poaster keeps each client's brand in its own kit.\n\nPick the kit, paste the link, and the post comes out in that client's colors, fonts and logo.\n\nAgency plan: $49/mo, or $39/mo billed annually. 14-day free trial at poaster.co.",
+    "hashtags": [
+      "socialmediamanager",
+      "agencylife",
+      "marketingtools"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Running social for a bunch of clients? Poaster keeps each client's brand in its own kit. Agency plan $49/mo, 14-day free trial. https://poaster.co"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:45.265Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "P56",
+        "photographer": "Nolan Issac",
+        "unsplash_url": "https://unsplash.com/photos/It0DCaCBr40",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P57",
+        "photographer": "Andrew Neel",
+        "unsplash_url": "https://unsplash.com/photos/cckf4TsHAuw",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P58",
+        "photographer": "Unsplash",
+        "unsplash_url": "https://unsplash.com/photos/NuFUbftUu_s",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P59",
+        "photographer": "Sincerely Media",
+        "unsplash_url": "https://unsplash.com/photos/ylveRpZ8L1s",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "running social for a bunch of clients?",
+          "photo": "P56"
+        },
+        {
+          "text": "each client gets its own brand kit",
+          "photo": "P57"
+        },
+        {
+          "text": "pick the kit, paste the link",
+          "photo": "P58"
+        },
+        {
+          "text": "every post comes out on brand",
+          "photo": "P59"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel of a team at laptops, with text about client brand kits in Poaster.",
+    "files": [
+      "2027-02-09-1.jpg",
+      "2027-02-09-2.jpg",
+      "2027-02-09-3.jpg",
+      "2027-02-09-4.jpg"
+    ]
+  }
+}

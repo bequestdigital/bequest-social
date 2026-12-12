@@ -187,6 +187,24 @@ export function validatePackage(pkg, entry) {
     const dashes = (String(text || '').match(/—/g) || []).length;
     if (dashes > 1) errors.push(`${where} uses ${dashes} em dashes — rewrite with periods or commas (at most one)`);
   }
+  // More tells from the Dec 2026 posts (Alex 12/11/26: "a lot of Claude speak").
+  // "That's not a trend. That's faithfulness to the work." and "Here's what's
+  // actually true" both shipped. Reject the stock phrases and the
+  // "isn't X. It's Y." reveal on every text surface.
+  const TELLS = [
+    [/\b(isn't|is not|aren't|wasn't)\b[^.!?\n]{0,60}[.!?]\s+(it's|it is|that's|they're)\b/i, '"isn\'t X. It\'s Y." reveal'],
+    [/\bnot (just )?(about )?[^.,\n]{1,40}, (it's|but)\b/i, '"not X, but Y" framing'],
+    [/\bhere'?s (the thing|what'?s (actually )?true|the truth)\b/i, '"here\'s the thing" opener'],
+    [/\bactually\b/i, '"actually"'],
+    [/\b(stewardship|faithfulness)\b/i, '"stewardship"/"faithfulness" used as filler'],
+    [/\b(game[- ]changer|unlock|elevate|leverage|delve|seamless|in today's)\b/i, 'stock marketing phrase'],
+  ];
+  for (const [where, text] of [['facebook', pkg?.facebook?.text], ['instagram', pkg?.instagram?.text], ...(pkg?.x?.posts || []).map((t, i) => [`x[${i}]`, t])]) {
+    for (const [re, label] of TELLS) {
+      const m = String(text || '').match(re);
+      if (m) errors.push(`${where} has an AI tell (${label}): "${m[0].slice(0, 60)}" — rewrite it plainly`);
+    }
+  }
 
   // POASTER product posts are grounded in content/poaster-facts.json: every
   // dollar figure or percentage on any surface must appear in its
@@ -432,6 +450,9 @@ async function main() {
   // generated. Skipping leaves a hole in the calendar; generating would put
   // invented client results on three public channels. The hole is the cheaper
   // failure, and ::error makes it loud in the run log.
+  // OFF entries hold a date open on purpose (e.g. Christmas Day): the planner
+  // sees the date as scheduled, and nothing is generated or published.
+  targets = targets.filter((t) => t.type !== 'OFF');
   const ungated = targets.filter((t) => t.type === 'PROOF' && !readEvidence(t.date));
   if (ungated.length) {
     targets = targets.filter((t) => !ungated.includes(t));

@@ -1,0 +1,45 @@
+{
+  "id": "2027-02-10",
+  "date": "2027-02-10",
+  "weekday": "Wed",
+  "weekTheme": "Getting Found",
+  "type": "POV",
+  "hook": "Plenty of families look up a church on Google before they visit for the first time, and your reviews are right there on the listing.",
+  "direction": "Hand-written branded post for churches and ministries.",
+  "facebook": {
+    "text": "Plenty of families look up a church on Google before they visit for the first time, and your reviews are right there on the listing.\n\nThat can feel strange for a church. But reviews are just people describing what it was like to visit. A few honest ones from members tell a nervous first-timer that the people are friendly and they won't be singled out.\n\nIf someone leaves a hard review, answer it kindly and in public. Visitors read the replies too."
+  },
+  "instagram": {
+    "text": "Plenty of families look up a church on Google before a first visit, and your reviews are right there on the listing.\n\nReviews are just people describing what it was like to visit. A few honest ones from members tell a nervous first-timer that the people are friendly.\n\nIf someone leaves a hard review, answer it kindly. Visitors read the replies too.",
+    "hashtags": [
+      "churchcommunications",
+      "googlereviews",
+      "churchguests"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Plenty of families look up a church on Google before a first visit, and the reviews are right there. If someone leaves a hard one, answer it kindly and in public. Visitors read the replies too."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:36.953Z",
+    "generator": "hand-authored-local",
+    "reader": "church",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "quote-card",
+    "data": {
+      "eyebrow": "For churches",
+      "quote": "Plenty of first-time visitors check your Google reviews before they walk in.",
+      "attribution": "",
+      "quoteMark": false
+    },
+    "alt": "Bequest Digital card: 'Plenty of first-time visitors check your Google reviews before they walk in.'",
+    "files": [
+      "2027-02-10.jpg"
+    ]
+  }
+}

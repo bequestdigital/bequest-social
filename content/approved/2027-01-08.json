@@ -1,0 +1,49 @@
+{
+  "id": "2027-01-08",
+  "date": "2027-01-08",
+  "weekday": "Fri",
+  "weekTheme": "Plan the Year",
+  "type": "TIP",
+  "hook": "Marketing gets easier when the big dates are on the calendar in January.",
+  "direction": "Hand-written branded post for small businesses.",
+  "facebook": {
+    "text": "Marketing gets easier when the big dates are on the calendar in January.\n\nStart with your busy season and work backward. If customers should hear from you a month before it starts, the planning has to start the month before that.\n\nAdd your slow months and any yearly sales too, even if the dates are rough. Once they're written down, nobody is throwing a promotion together the night before."
+  },
+  "instagram": {
+    "text": "Marketing gets easier when the big dates are on the calendar in January.\n\nStart with your busy season and work backward. If customers should hear from you a month ahead, planning starts the month before that.\n\nAdd your slow months and yearly sales too, even if the dates are rough.",
+    "hashtags": [
+      "smallbusinessmarketing",
+      "marketingplan",
+      "smallbusinessowner"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Put your 2027 dates on the calendar now: busy season, slow months, yearly sales, anything new. Then work backward so nothing gets thrown together the night before."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:24.802Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "tip-card",
+    "data": {
+      "eyebrow": "For small businesses",
+      "title": "Put these dates on the calendar now",
+      "items": [
+        "Your busy season",
+        "Your slowest month",
+        "Sales or promotions you run every year",
+        "Anything new you're launching"
+      ]
+    },
+    "alt": "Bequest Digital card for small businesses titled 'Put these dates on the calendar now': your busy season, your slowest month, yearly sales or promotions, anything new you're launching.",
+    "files": [
+      "2027-01-08.jpg"
+    ]
+  }
+}

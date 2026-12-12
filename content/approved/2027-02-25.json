@@ -1,0 +1,88 @@
+{
+  "id": "2027-02-25",
+  "date": "2027-02-25",
+  "weekday": "Thu",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "For churches: Poaster can make your weekly announcement graphics match your brand without a designer.",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "For churches: Poaster can make your weekly announcement graphics match your brand without a designer.\n\nPaste your church website and it pulls your colors, fonts and logo. The free plan covers one brand, with all templates and 10 exports a day.\n\nStart at poaster.co."
+  },
+  "instagram": {
+    "text": "For churches: Poaster can make your weekly announcement graphics match your brand without a designer.\n\nPaste your church website and it pulls your colors, fonts and logo. The free plan covers one brand and 10 exports a day.\n\nStart at poaster.co.",
+    "hashtags": [
+      "churchcommunications",
+      "churchmedia",
+      "marketingtools"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Church announcement graphics that match your brand: paste your church website into Poaster and it pulls your colors and logo. Free plan covers one brand. https://poaster.co/try"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:47.099Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "P35",
+        "photographer": "charlesdeluvio",
+        "unsplash_url": "https://unsplash.com/photos/DgoyKNgPiFQ",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P36",
+        "photographer": "Priscilla Du Preez",
+        "unsplash_url": "https://unsplash.com/photos/OEdkPaxYMXU",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P37",
+        "photographer": "Corinne Kutz",
+        "unsplash_url": "https://unsplash.com/photos/tMI2_-r5Nfo",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P38",
+        "photographer": "Etienne Boulanger",
+        "unsplash_url": "https://unsplash.com/photos/aafOjsh-9jU",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "church announcements that match your brand",
+          "photo": "P35"
+        },
+        {
+          "text": "paste your church website",
+          "photo": "P36"
+        },
+        {
+          "text": "poaster pulls your colors and logo",
+          "photo": "P37"
+        },
+        {
+          "text": "the free plan covers one brand",
+          "photo": "P38"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel with text about using Poaster for on-brand church announcement graphics.",
+    "files": [
+      "2027-02-25-1.jpg",
+      "2027-02-25-2.jpg",
+      "2027-02-25-3.jpg",
+      "2027-02-25-4.jpg"
+    ]
+  }
+}

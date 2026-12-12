@@ -1,0 +1,44 @@
+{
+  "id": "2027-01-18",
+  "date": "2027-01-18",
+  "weekday": "Mon",
+  "weekTheme": "Plan the Year",
+  "type": "PROOF",
+  "hook": "We love hearing this from a pastor.",
+  "direction": "Hand-written branded post for churches and ministries.",
+  "facebook": {
+    "text": "We love hearing this from a pastor.\n\n\"We have already been seeing the fruits of their labor as the last three visitors to our church found us through our new website.\" Scott, Pastor\n\nA church website's main job is to help a visitor find you and know what to expect on Sunday morning. When it does that, people show up."
+  },
+  "instagram": {
+    "text": "We love hearing this from a pastor.\n\n\"We have already been seeing the fruits of their labor as the last three visitors to our church found us through our new website.\" Scott, Pastor\n\nA church website's main job is to help a visitor find you and know what to expect on Sunday morning.",
+    "hashtags": [
+      "churchwebsite",
+      "churchcommunications",
+      "testimonial"
+    ]
+  },
+  "x": {
+    "posts": [
+      "\"We have already been seeing the fruits of their labor as the last three visitors to our church found us through our new website.\" Scott, Pastor"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:24.917Z",
+    "generator": "hand-authored-local",
+    "reader": "church",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "quote-card",
+    "data": {
+      "eyebrow": "From a client",
+      "quote": "The last three visitors to our church found us through our new website.",
+      "attribution": "Scott, Pastor"
+    },
+    "alt": "Bequest Digital quote card: 'The last three visitors to our church found us through our new website.' Scott, Pastor.",
+    "files": [
+      "2027-01-18.jpg"
+    ]
+  }
+}

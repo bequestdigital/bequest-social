@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "weekday": "Mon",
+  "weekTheme": "Closing Out the Year",
+  "type": "TIP",
+  "hook": "Before you close the books on 2026, write down where your customers came from.",
+  "direction": "Hand-written branded post for small businesses.",
+  "facebook": {
+    "text": "Before you close the books on 2026, write down where your customers came from.\n\nPull up your last 20 new customers. Next to each name, write how they found you: a referral, Google, the sign out front, a friend from church. If you don't know, write \"don't know.\" That tells you something too.\n\nOne source usually shows up more than the rest. That's where January's time and money should go.\n\nIf you'd like a quick read on what's working, our free scorecard takes about five minutes: mybequestdigital.com/scorecard"
+  },
+  "instagram": {
+    "text": "Before you close the books on 2026, write down where your customers came from.\n\nPull up your last 20 new customers. Next to each name, write how they found you. If you don't know, write \"don't know.\" That tells you something too.\n\nOne source usually shows up more than the rest. That's where January's time and money should go.\n\nOur free scorecard takes about five minutes: mybequestdigital.com/scorecard",
+    "hashtags": [
+      "smallbusinessmarketing",
+      "smallbusinessowner",
+      "marketingtips"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Before you close the books on 2026: list your last 20 new customers and how each one found you. Whatever shows up most is where January's time should go. Free scorecard: https://mybequestdigital.com/scorecard"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:18.642Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "tip-card",
+    "data": {
+      "eyebrow": "Closing out the year",
+      "title": "Where did this year's customers come from?",
+      "items": [
+        "Pull up your last 20 new customers",
+        "Write down how each one found you",
+        "Circle the source that shows up most",
+        "Spend January doing more of that"
+      ]
+    },
+    "alt": "Green Bequest Digital card titled 'Where did this year's customers come from?' with four numbered steps.",
+    "files": [
+      "2026-12-14.jpg"
+    ]
+  }
+}

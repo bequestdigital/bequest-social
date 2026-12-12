@@ -1,0 +1,55 @@
+{
+  "id": "2027-02-05",
+  "date": "2027-02-05",
+  "weekday": "Fri",
+  "weekTheme": "Getting Found",
+  "type": "TIP",
+  "hook": "The best time to ask for a Google review is right after a customer thanks you.",
+  "direction": "Hand-written ugc-photo post for small businesses.",
+  "facebook": {
+    "text": "The best time to ask for a Google review is right after a customer thanks you.\n\nSay it in person: \"Would you mind leaving us a quick review? I'll text you the link.\" Then text the link while they're still standing there.\n\nPlenty of happy customers will do it if you make it easy. Very few will go looking for your listing on their own."
+  },
+  "instagram": {
+    "text": "The best time to ask for a Google review is right after a customer thanks you.\n\nSay it in person: \"Would you mind leaving us a quick review? I'll text you the link.\" Then text it while they're still standing there.\n\nPlenty of happy customers will do it if you make it easy.",
+    "hashtags": [
+      "googlereviews",
+      "smallbusinesstips",
+      "customerservice"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Best time to ask for a Google review: right after a customer thanks you. Ask in person, then text them the link before they leave."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:30.549Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B19",
+        "photographer": "SpotOn",
+        "unsplash_url": "https://unsplash.com/photos/yXndKBtVbZA",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-photo",
+    "data": {
+      "slides": [
+        {
+          "text": "the best time to ask for a review is right after a customer thanks you",
+          "photo": "B19"
+        }
+      ]
+    },
+    "alt": "A man at a shop counter helping a customer at the register, with the text 'the best time to ask for a review is right after a customer thanks you'.",
+    "files": [
+      "2027-02-05.jpg"
+    ]
+  }
+}

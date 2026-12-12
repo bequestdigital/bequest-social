@@ -1,0 +1,88 @@
+{
+  "id": "2027-02-04",
+  "date": "2027-02-04",
+  "weekday": "Thu",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "Need a photo for your post? In Poaster, hit \"Find a free photo.\"",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "Need a photo for your post? In Poaster, hit \"Find a free photo.\"\n\nIt searches public-domain and CC0 photos and drops the one you pick straight into your graphic. It works on the free try page too.\n\npoaster.co"
+  },
+  "instagram": {
+    "text": "Need a photo for your post? In Poaster, hit \"Find a free photo.\"\n\nIt searches public-domain and CC0 photos and drops the one you pick straight into your graphic. It works on the free try page too.\n\npoaster.co",
+    "hashtags": [
+      "stockphotos",
+      "contentcreation",
+      "marketingtools"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Poaster's \"Find a free photo\" button searches public-domain and CC0 photos and drops your pick into the graphic. Works on the free try page: https://poaster.co/try"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:44.921Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "P51",
+        "photographer": "Annie Spratt",
+        "unsplash_url": "https://unsplash.com/photos/MChSQHxGZrQ",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P52",
+        "photographer": "Annie Spratt",
+        "unsplash_url": "https://unsplash.com/photos/sggw4-qDD54",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P54",
+        "photographer": "Alex Knight",
+        "unsplash_url": "https://unsplash.com/photos/j4uuKnN43_M",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P55",
+        "photographer": "Lauren Mancke",
+        "unsplash_url": "https://unsplash.com/photos/aOC7TSLb1o8",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "need a photo for your post?",
+          "photo": "P51"
+        },
+        {
+          "text": "hit \"find a free photo\"",
+          "photo": "P52"
+        },
+        {
+          "text": "public-domain and cc0 photos",
+          "photo": "P54"
+        },
+        {
+          "text": "dropped straight into your graphic",
+          "photo": "P55"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel with text about Poaster's free photo search for public-domain and CC0 photos.",
+    "files": [
+      "2027-02-04-1.jpg",
+      "2027-02-04-2.jpg",
+      "2027-02-04-3.jpg",
+      "2027-02-04-4.jpg"
+    ]
+  }
+}

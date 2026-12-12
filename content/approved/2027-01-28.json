@@ -1,0 +1,88 @@
+{
+  "id": "2027-01-28",
+  "date": "2027-01-28",
+  "weekday": "Thu",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "Make one graphic in Poaster and you get it in every size: Instagram feed and Stories, LinkedIn, X, Pinterest and link previews.",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "Make one graphic in Poaster and you get it in every size: Instagram feed and Stories, LinkedIn, X, Pinterest and link previews.\n\nEach size shows which platforms it fits, so you're not guessing which file goes where.\n\nTry 3 free downloads at poaster.co."
+  },
+  "instagram": {
+    "text": "Make one graphic in Poaster and you get it in every size: Instagram feed and Stories, LinkedIn, X, Pinterest and link previews.\n\nEach size shows which platforms it fits, so you're not guessing which file goes where.\n\nTry 3 free downloads at poaster.co.",
+    "hashtags": [
+      "socialmediamarketing",
+      "contentcreation",
+      "marketingtools"
+    ]
+  },
+  "x": {
+    "posts": [
+      "One graphic in Poaster gives you every size: IG feed and Stories, LinkedIn, X, Pinterest, link previews. Each one labeled with where it fits. https://poaster.co/try"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:44.131Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "P43",
+        "photographer": "Swello",
+        "unsplash_url": "https://unsplash.com/photos/-UtJxTRAndY",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P44",
+        "photographer": "Rahul Chakraborty",
+        "unsplash_url": "https://unsplash.com/photos/xsGxhtAsfSA",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P45",
+        "photographer": "Nathan Dumlao",
+        "unsplash_url": "https://unsplash.com/photos/kLmt1mpGJVg",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P46",
+        "photographer": "ROBIN WORRALL",
+        "unsplash_url": "https://unsplash.com/photos/FPt10LXK0cg",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "one graphic. every size.",
+          "photo": "P43"
+        },
+        {
+          "text": "instagram feed and stories",
+          "photo": "P44"
+        },
+        {
+          "text": "linkedin, x and pinterest",
+          "photo": "P45"
+        },
+        {
+          "text": "each size tells you where it fits",
+          "photo": "P46"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel with text: one graphic, every size; instagram feed and stories; linkedin, x and pinterest; each size tells you where it fits.",
+    "files": [
+      "2027-01-28-1.jpg",
+      "2027-01-28-2.jpg",
+      "2027-01-28-3.jpg",
+      "2027-01-28-4.jpg"
+    ]
+  }
+}

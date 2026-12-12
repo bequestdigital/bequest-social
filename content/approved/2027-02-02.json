@@ -1,0 +1,88 @@
+{
+  "id": "2027-02-02",
+  "date": "2027-02-02",
+  "weekday": "Tue",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "Poaster's AI brand pull looks at your live website and picks out your real logo, colors, typefaces and a template style that fits.",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "Poaster's AI brand pull looks at your live website and picks out your real logo, colors, typefaces and a template style that fits.\n\nFree accounts get 2 pulls, Solo gets 10 a month and Agency gets 50 a month. The quick import without AI is unlimited.\n\nTry it at poaster.co."
+  },
+  "instagram": {
+    "text": "Poaster's AI brand pull looks at your live website and picks out your real logo, colors, typefaces and a template style that fits.\n\nFree accounts get 2 pulls. The quick import without AI is unlimited.\n\nTry it at poaster.co.",
+    "hashtags": [
+      "marketingtools",
+      "branding",
+      "ai"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Poaster's AI brand pull reads your live website and picks your real logo, colors and typefaces. Free accounts get 2 pulls. https://poaster.co/try"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:44.543Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "P35",
+        "photographer": "charlesdeluvio",
+        "unsplash_url": "https://unsplash.com/photos/DgoyKNgPiFQ",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P47",
+        "photographer": "Marvin Meyer",
+        "unsplash_url": "https://unsplash.com/photos/SYTO3xs06fU",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P64",
+        "photographer": "Vitaly Gariev",
+        "unsplash_url": "https://unsplash.com/photos/xngIdNiVq9w",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P51",
+        "photographer": "Annie Spratt",
+        "unsplash_url": "https://unsplash.com/photos/MChSQHxGZrQ",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "poaster's ai brand pull looks at your real website",
+          "photo": "P35"
+        },
+        {
+          "text": "it finds your actual logo",
+          "photo": "P47"
+        },
+        {
+          "text": "your colors and typefaces",
+          "photo": "P64"
+        },
+        {
+          "text": "and a template style that fits",
+          "photo": "P51"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel with text about Poaster's AI brand pull finding your real logo, colors, typefaces and a template style.",
+    "files": [
+      "2027-02-02-1.jpg",
+      "2027-02-02-2.jpg",
+      "2027-02-02-3.jpg",
+      "2027-02-02-4.jpg"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "2027-02-22",
+  "date": "2027-02-22",
+  "weekday": "Mon",
+  "weekTheme": "Getting Found",
+  "type": "TIP",
+  "hook": "Spring is the busy season for a lot of local businesses. The work you do now on Google, your website and your reviews is what pays off when the phone starts ringing.",
+  "direction": "Hand-written video post for small businesses.",
+  "facebook": {
+    "text": "Spring is the busy season for a lot of local businesses. The work you do now on Google, your website and your reviews is what pays off when the phone starts ringing.\n\nPick one of those this week and finish it."
+  },
+  "instagram": {
+    "text": "Spring is the busy season for a lot of local businesses. The work you do now on Google, your website and your reviews pays off when the phone starts ringing.\n\nPick one of those this week and finish it.",
+    "hashtags": [
+      "localbusiness",
+      "smallbusinesstips",
+      "localseo"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Spring is busy season for a lot of local businesses. The Google, website and review work you do now pays off when the phone starts ringing. Pick one this week and finish it."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:37.035Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "promo-video",
+    "data": {
+      "source": "homepage hero montage (Mixkit free clips)",
+      "line": "be easy to find before spring gets busy"
+    },
+    "alt": "Twelve-second montage of small business owners at work, with the text 'be easy to find before spring gets busy'.",
+    "files": [
+      "2027-02-22.jpg"
+    ]
+  },
+  "video": {
+    "file": "2027-02-22.mp4",
+    "duration_seconds": 12,
+    "aspect": "4:5 (1080x1350)"
+  }
+}

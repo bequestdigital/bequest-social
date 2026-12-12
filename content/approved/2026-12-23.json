@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-23",
+  "date": "2026-12-23",
+  "weekday": "Wed",
+  "weekTheme": "Closing Out the Year",
+  "type": "ASK",
+  "hook": "Business owners: looking back at this year, what's one thing you'd change about how you marketed your business?",
+  "direction": "Hand-written ig-native post for small businesses.",
+  "facebook": {
+    "text": "Business owners: looking back at this year, what's one thing you'd change about how you marketed your business?\n\nMaybe it's your website, your social posts, how you followed up with leads, or something else entirely. Leave it in the comments. Short answers are fine."
+  },
+  "instagram": {
+    "text": "Business owners: looking back at this year, what's one thing you'd change about how you marketed?\n\nThe website, social posts, following up with leads, something else? Leave it in the comments. Short answers are fine.",
+    "hashtags": [
+      "smallbusinessowner",
+      "smallbusinessmarketing",
+      "entrepreneurlife"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Business owners: what's one thing you'd change about how you marketed this year? Reply and tell us."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:18.900Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "ig-native",
+    "data": {
+      "preset": "whitePanel",
+      "text": "business owners: what's one thing you'd change about how you marketed this year?",
+      "sub": ""
+    },
+    "alt": "Chat-style text card asking business owners what they would change about how they marketed this year.",
+    "files": [
+      "2026-12-23.jpg"
+    ]
+  }
+}

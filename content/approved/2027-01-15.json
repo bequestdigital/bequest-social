@@ -1,0 +1,44 @@
+{
+  "id": "2027-01-15",
+  "date": "2027-01-15",
+  "weekday": "Fri",
+  "weekTheme": "Plan the Year",
+  "type": "POV",
+  "hook": "It's January 15. Does your website still show holiday hours or a Christmas sale?",
+  "direction": "Hand-written ig-native post for small businesses.",
+  "facebook": {
+    "text": "It's January 15. Does your website still show holiday hours or a Christmas sale?\n\nIt happens a lot. December is busy and the website is the last thing anyone thinks about.\n\nTake five minutes today. Swap the banner for what's next, and check that your regular hours are right on Google too. A customer checking you out this week should see this week."
+  },
+  "instagram": {
+    "text": "It's January 15. Does your website still show holiday hours or a Christmas sale?\n\nIt happens a lot. December is busy and the website is the last thing anyone thinks about.\n\nTake five minutes today and swap the banner for what's next. A customer checking you out this week should see this week.",
+    "hashtags": [
+      "smallbusinessowner",
+      "smallbusinesswebsite",
+      "smallbusinesstips"
+    ]
+  },
+  "x": {
+    "posts": [
+      "It's January 15. If your website still shows holiday hours, take five minutes and swap in what's next. Customers checking you out this week should see this week."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:24.917Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "ig-native",
+    "data": {
+      "preset": "typewriter",
+      "text": "it's january 15. does your website still say holiday hours?",
+      "sub": ""
+    },
+    "alt": "Typewriter-style text card: 'it's january 15. does your website still say holiday hours?'.",
+    "files": [
+      "2027-01-15.jpg"
+    ]
+  }
+}

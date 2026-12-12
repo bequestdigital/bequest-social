@@ -1,0 +1,88 @@
+{
+  "id": "2027-02-11",
+  "date": "2027-02-11",
+  "weekday": "Thu",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "Not every post should look like a designed card. Sometimes the casual, typed-it-in-the-app look fits better.",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "Not every post should look like a designed card. Sometimes the casual, typed-it-in-the-app look fits better.\n\nPoaster has an Instagram-native template family (IG Native) right alongside the designed brand cards, so you can make both in one place.\n\nTry 3 free downloads at poaster.co."
+  },
+  "instagram": {
+    "text": "Not every post should look like a designed card. Sometimes the casual, typed-it-in-the-app look fits better.\n\nPoaster has an IG Native template family right next to the designed brand cards, so you can make both in one place.\n\nTry 3 free downloads at poaster.co.",
+    "hashtags": [
+      "instagramtips",
+      "contentcreation",
+      "marketingtools"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Poaster has an Instagram-native look (IG Native) next to the designed brand cards, so casual and branded posts come out of the same tool. https://poaster.co/try"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:45.612Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "P60",
+        "photographer": "Redmind Studio",
+        "unsplash_url": "https://unsplash.com/photos/OLXBoNfb8kA",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P61",
+        "photographer": "Parabol",
+        "unsplash_url": "https://unsplash.com/photos/XklL9zyYa6Y",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P62",
+        "photographer": "Paymo",
+        "unsplash_url": "https://unsplash.com/photos/nMDjEyge8KA",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P63",
+        "photographer": "Olya P",
+        "unsplash_url": "https://unsplash.com/photos/hUdpjZpnyf8",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "not every post should look designed",
+          "photo": "P60"
+        },
+        {
+          "text": "the ig native look reads like you typed it in the app",
+          "photo": "P61"
+        },
+        {
+          "text": "right next to your branded cards",
+          "photo": "P62"
+        },
+        {
+          "text": "same tool",
+          "photo": "P63"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel with text about Poaster's Instagram-native template look.",
+    "files": [
+      "2027-02-11-1.jpg",
+      "2027-02-11-2.jpg",
+      "2027-02-11-3.jpg",
+      "2027-02-11-4.jpg"
+    ]
+  }
+}

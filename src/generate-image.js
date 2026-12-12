@@ -100,6 +100,8 @@ const builders = {
           EYEBROW: esc(d.eyebrow || pkg.weekTheme || ''),
           QUOTE: esc(d.quote),
           ATTRIBUTION: esc(d.attribution || ''),
+          // Statements that aren't quotes (e.g. a Game Plan tagline) set quoteMark:false.
+          QMARK_CLASS: d.quoteMark === false ? ' none' : '',
           SIZE_CLASS: sizeClass(d.quote.length, [[80, 'q-xl'], [130, 'q-lg'], [190, 'q-md'], [Infinity, 'q-sm']]),
         }),
       },

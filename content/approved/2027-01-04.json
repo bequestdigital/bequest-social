@@ -1,0 +1,48 @@
+{
+  "id": "2027-01-04",
+  "date": "2027-01-04",
+  "weekday": "Mon",
+  "weekTheme": "Plan the Year",
+  "type": "TIP",
+  "hook": "Stop writing marketing plans nobody reads.",
+  "direction": "Hand-written video post for small businesses.",
+  "facebook": {
+    "text": "Stop writing marketing plans nobody reads.\n\nYours can fit on one page. Write down who you want to reach and where they'll find you. Then list what you'll do each week, with a date next to it.\n\nA short plan you look at every week will do more for you than a long one sitting in a folder."
+  },
+  "instagram": {
+    "text": "Stop writing marketing plans nobody reads.\n\nYours can fit on one page. Write down who you want to reach and where they'll find you. Then list what you'll do each week, with a date next to it.\n\nA short plan you look at every week will do more for you than a long one sitting in a folder.",
+    "hashtags": [
+      "smallbusinessmarketing",
+      "marketingplan",
+      "newyear"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Stop writing marketing plans nobody reads. Yours can fit on one page: who you want to reach, where they'll find you, and what you'll do each week, with dates."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:18.980Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "promo-video",
+    "data": {
+      "source": "homepage hero montage (Mixkit free clips)",
+      "line": "stop writing marketing plans nobody reads"
+    },
+    "alt": "Twelve-second montage of small business owners at work, with the text 'stop writing marketing plans nobody reads'.",
+    "files": [
+      "2027-01-04.jpg"
+    ]
+  },
+  "video": {
+    "file": "2027-01-04.mp4",
+    "duration_seconds": 12,
+    "aspect": "4:5 (1080x1350)"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "2027-02-03",
+  "date": "2027-02-03",
+  "weekday": "Wed",
+  "weekTheme": "Getting Found",
+  "type": "TIP",
+  "hook": "When someone searches for what you sell plus \"near me,\" Google shows a map and a few listings before any website. Your Google Business Profile is that listing, and it's free.",
+  "direction": "Hand-written branded post for small businesses.",
+  "facebook": {
+    "text": "When someone searches for what you sell plus \"near me,\" Google shows a map and a few listings before any website. Your Google Business Profile is that listing, and it's free.\n\nClaim it, check your hours and phone number, add real photos and pick the category that fits best. Then ask a few happy customers to leave a review.\n\nWant to see how your business shows up overall? Take the free scorecard: mybequestdigital.com/scorecard"
+  },
+  "instagram": {
+    "text": "When someone searches for what you sell plus \"near me,\" Google shows a map and a few listings before any website. Your Google Business Profile is that listing, and it's free.\n\nClaim it, check your hours, add real photos and pick the right category. Then ask a few happy customers for a review.\n\nFree scorecard: mybequestdigital.com/scorecard",
+    "hashtags": [
+      "smallbusinessowner",
+      "googlebusinessprofile",
+      "localseo"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Your Google Business Profile shows up before your website when someone searches \"near me.\" It's free. Claim it, check your hours, add real photos. https://mybequestdigital.com/scorecard"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:30.549Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "tip-card",
+    "data": {
+      "eyebrow": "For local businesses",
+      "title": "Set up your Google Business Profile",
+      "items": [
+        "Claim it at business.google.com",
+        "Check your hours and phone number",
+        "Upload real photos of your shop and team",
+        "Pick the category that fits best",
+        "Ask a few happy customers for a review"
+      ]
+    },
+    "alt": "Bequest Digital card for local businesses titled 'Set up your Google Business Profile' with five setup steps.",
+    "files": [
+      "2027-02-03.jpg"
+    ]
+  }
+}

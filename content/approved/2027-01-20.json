@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-20",
+  "date": "2027-01-20",
+  "weekday": "Wed",
+  "weekTheme": "Plan the Year",
+  "type": "TIP",
+  "hook": "If you track one marketing number this year, make it this one: how many new people contacted you this month.",
+  "direction": "Hand-written ugc-photo post for small businesses.",
+  "facebook": {
+    "text": "If you track one marketing number this year, make it this one: how many new people contacted you this month.\n\nCalls, form fills, emails, walk-ins who say they found you online. Write the total down on the first Monday of every month. After three months you'll know whether things are getting better or worse, and you can stop guessing.\n\nThe free scorecard can help you see which part of your marketing to fix first: mybequestdigital.com/scorecard"
+  },
+  "instagram": {
+    "text": "If you track one marketing number this year, make it this one: how many new people contacted you this month.\n\nCalls, form fills, emails, walk-ins. Write the total down on the first Monday of every month. After three months you'll know whether things are getting better or worse.\n\nFree scorecard: mybequestdigital.com/scorecard",
+    "hashtags": [
+      "smallbusinessowner",
+      "smallbusinesstips",
+      "marketingtips"
+    ]
+  },
+  "x": {
+    "posts": [
+      "One marketing number to track this year: how many new people contacted you this month. Write it down on the first Monday. Three months in, you'll stop guessing. https://mybequestdigital.com/scorecard"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:24.918Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B08",
+        "photographer": "Jakub Żerdzicki",
+        "unsplash_url": "https://unsplash.com/photos/1rm4_SojyNM",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-photo",
+    "data": {
+      "slides": [
+        {
+          "text": "track one number this year: how many new people reached out",
+          "photo": "B08"
+        }
+      ]
+    },
+    "alt": "A hand writing notes in a notebook at a desk, with the text 'track one number this year: how many new people reached out'.",
+    "files": [
+      "2027-01-20.jpg"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "2027-02-26",
+  "date": "2027-02-26",
+  "weekday": "Fri",
+  "weekTheme": "Getting Found",
+  "type": "TIP",
+  "hook": "Easter is a month away, on March 28. This is a good week to make sure Google has your Easter service times.",
+  "direction": "Hand-written ugc-photo post for churches and ministries.",
+  "facebook": {
+    "text": "Easter is a month away, on March 28. This is a good week to make sure Google has your Easter service times.\n\nIn your Google Business Profile, add special hours for Easter Sunday and any Good Friday service. Then check that your website and Facebook page say the same thing.\n\nWant a quick look at how easy your church is to find online? Take the free scorecard: mybequestdigital.com/scorecard"
+  },
+  "instagram": {
+    "text": "Easter is a month away, on March 28. This is a good week to make sure Google has your Easter service times.\n\nAdd special hours in your Google Business Profile for Easter Sunday and any Good Friday service, then check your website matches.\n\nFree scorecard: mybequestdigital.com/scorecard",
+    "hashtags": [
+      "easter2027",
+      "churchcommunications",
+      "googlebusinessprofile"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Easter is March 28. Add your Easter and Good Friday times as special hours in your church's Google Business Profile, and check your website matches. https://mybequestdigital.com/scorecard"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:43.266Z",
+    "generator": "hand-authored-local",
+    "reader": "church",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B13",
+        "photographer": "valerie gionet",
+        "unsplash_url": "https://unsplash.com/photos/O5x_vbkkRTA",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-photo",
+    "data": {
+      "slides": [
+        {
+          "text": "easter is march 28. does google have your service times?",
+          "photo": "B13"
+        }
+      ]
+    },
+    "alt": "A white church with a steeple under a blue sky, with the text 'easter is march 28. does google have your service times?'.",
+    "files": [
+      "2027-02-26.jpg"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "2027-01-13",
+  "date": "2027-01-13",
+  "weekday": "Wed",
+  "weekTheme": "Plan the Year",
+  "type": "POV",
+  "hook": "Some marketing work feels productive and doesn't move much. Some of it is boring and brings in customers every week.",
+  "direction": "Hand-written branded post for small businesses.",
+  "facebook": {
+    "text": "Some marketing work feels productive and doesn't move much. Some of it is boring and brings in customers every week.\n\nAnswering reviews and calling leads back the same day aren't exciting. They also tend to matter more than a new logo or a new platform.\n\nBefore you add anything this year, check that the boring work is getting done."
+  },
+  "instagram": {
+    "text": "Some marketing work feels productive and doesn't move much. Some of it is boring and brings in customers every week.\n\nAnswering reviews and calling leads back the same day aren't exciting. They also tend to matter more than a new logo or a new platform.\n\nBefore you add anything this year, check that the boring work is getting done.",
+    "hashtags": [
+      "smallbusinessmarketing",
+      "marketingtips",
+      "smallbusinessowner"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Answering reviews and calling leads back the same day aren't exciting. They usually matter more than a new logo or a new platform. Get the boring work done first."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:24.917Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "diagram",
+    "data": {
+      "eyebrow": "Plan the year",
+      "mode": "columns",
+      "title": "Busy work vs. work that brings customers",
+      "columns": {
+        "left": {
+          "label": "Feels productive",
+          "items": [
+            "Posting every day with no plan",
+            "Redesigning the logo again",
+            "Trying a new platform each month"
+          ]
+        },
+        "right": {
+          "label": "Brings in customers",
+          "items": [
+            "Answering every review",
+            "Calling leads back the same day",
+            "Keeping your Google listing current"
+          ]
+        }
+      }
+    },
+    "alt": "Side-by-side Bequest Digital card: 'Feels productive' (daily posting with no plan, another logo redesign, a new platform each month) versus 'Brings in customers' (answering reviews, same-day callbacks, a current Google listing).",
+    "files": [
+      "2027-01-13.jpg"
+    ]
+  }
+}

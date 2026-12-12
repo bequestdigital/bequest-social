@@ -1,0 +1,73 @@
+{
+  "id": "2027-02-24",
+  "date": "2027-02-24",
+  "weekday": "Wed",
+  "weekTheme": "Getting Found",
+  "type": "TIP",
+  "hook": "Google and your customers want the same thing from your homepage: a fast, plain answer to \"what do you do, and where?\"",
+  "direction": "Hand-written branded post for small businesses.",
+  "facebook": {
+    "text": "Google and your customers want the same thing from your homepage: a fast, plain answer to \"what do you do, and where?\"\n\nPut that answer at the top, in the words customers search. Add a phone number they can tap. Then show a little proof that you're real.\n\nSwipe through for the four parts."
+  },
+  "instagram": {
+    "text": "Google and your customers want the same thing from your homepage: a fast, plain answer to \"what do you do, and where?\"\n\nPut that answer at the top, in the words customers search. Add a phone number they can tap, and a little proof that you're real.\n\nSwipe through for the four parts.",
+    "hashtags": [
+      "smallbusinesswebsite",
+      "localseo",
+      "webdesign"
+    ]
+  },
+  "x": {
+    "posts": [
+      "The top of your homepage should say what you do (in words people search), who it's for, how to reach you, and show proof you're real. Before anyone scrolls."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:43.266Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "carousel",
+    "data": {
+      "eyebrow": "Getting found",
+      "cover": {
+        "title": "What the top of your homepage should say",
+        "subtitle": "Four things, before anyone scrolls"
+      },
+      "slides": [
+        {
+          "title": "What you do",
+          "body": "In the words a customer would search. \"Roof repair in York, PA\" works better than a clever slogan."
+        },
+        {
+          "title": "Who it's for",
+          "body": "Homeowners, restaurants, small churches. Name them so the right people know they're in the right place."
+        },
+        {
+          "title": "How to reach you",
+          "body": "A phone number people can tap and one clear button. Don't make anyone scroll for it."
+        },
+        {
+          "title": "Proof you're real",
+          "body": "A couple of recent reviews or a photo of your actual team."
+        }
+      ],
+      "end": {
+        "title": "Need help with your homepage?",
+        "subtitle": "mybequestdigital.com"
+      }
+    },
+    "alt": "Six-slide Bequest Digital carousel: 'What the top of your homepage should say', covering what you do, who it's for, how to reach you and proof you're real.",
+    "files": [
+      "2027-02-24-1.jpg",
+      "2027-02-24-2.jpg",
+      "2027-02-24-3.jpg",
+      "2027-02-24-4.jpg",
+      "2027-02-24-5.jpg",
+      "2027-02-24-6.jpg"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "2027-01-26",
+  "date": "2027-01-26",
+  "weekday": "Tue",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "Poaster has a free plan, and it doesn't expire.",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "Poaster has a free plan, and it doesn't expire.\n\nYou get one brand, all the templates and 10 exports a day. Free downloads carry a small \"Made with Poaster\" mark. Paid plans remove it.\n\nStart at poaster.co. No credit card needed."
+  },
+  "instagram": {
+    "text": "Poaster has a free plan, and it doesn't expire.\n\nOne brand, all the templates, 10 exports a day. Free downloads carry a small \"Made with Poaster\" mark. Paid plans remove it.\n\nStart at poaster.co. No credit card needed.",
+    "hashtags": [
+      "marketingtools",
+      "freetools",
+      "socialmediatips"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Poaster's free plan doesn't expire: one brand, all templates, 10 exports a day. https://poaster.co/try"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:43.730Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "P39",
+        "photographer": "Kelly Sikkema",
+        "unsplash_url": "https://unsplash.com/photos/r3zfwg1ByUI",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P40",
+        "photographer": "Berke Citak",
+        "unsplash_url": "https://unsplash.com/photos/0cpyFsSUiSc",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P41",
+        "photographer": "Swello",
+        "unsplash_url": "https://unsplash.com/photos/7ljc7nkjNcc",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P42",
+        "photographer": "Swello",
+        "unsplash_url": "https://unsplash.com/photos/CkYIMdehoX4",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "poaster has a free plan. for life.",
+          "photo": "P39"
+        },
+        {
+          "text": "one brand",
+          "photo": "P40"
+        },
+        {
+          "text": "every template",
+          "photo": "P41"
+        },
+        {
+          "text": "10 exports a day",
+          "photo": "P42"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel with text: poaster has a free plan, for life; one brand; every template; 10 exports a day.",
+    "files": [
+      "2027-01-26-1.jpg",
+      "2027-01-26-2.jpg",
+      "2027-01-26-3.jpg",
+      "2027-01-26-4.jpg"
+    ]
+  }
+}

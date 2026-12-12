@@ -1,0 +1,45 @@
+{
+  "id": "2027-01-06",
+  "date": "2027-01-06",
+  "weekday": "Wed",
+  "weekTheme": "Plan the Year",
+  "type": "GAMEPLAN",
+  "hook": "Plenty of small businesses and churches don't need an agency yet. They need a clear plan and a little confidence to run it.",
+  "direction": "Hand-written branded post for businesses and churches.",
+  "facebook": {
+    "text": "Plenty of small businesses and churches don't need an agency yet. They need a clear plan and a little confidence to run it.\n\nThat's what the Game Plan Session is for. You spend 90 minutes with Alex or Tyler working through where your marketing stands, and you leave with a written 90-day plan built from your scorecard results.\n\nIt's $329, one time. If you decide you want ongoing help within 60 days, what you paid is credited toward a monthly plan.\n\nmybequestdigital.com/game-plan"
+  },
+  "instagram": {
+    "text": "Plenty of small businesses and churches don't need an agency yet. They need a clear plan and a little confidence to run it.\n\nThe Game Plan Session is 90 minutes with Alex or Tyler. You leave with a written 90-day plan built from your scorecard results.\n\n$329, one time. If you start a monthly plan within 60 days, what you paid is credited toward it.\n\nmybequestdigital.com/game-plan",
+    "hashtags": [
+      "smallbusinessmarketing",
+      "churchcommunications",
+      "marketingplan"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Not ready for an agency? The Game Plan Session: 90 minutes with Alex or Tyler and a written 90-day plan you can run yourself. $329, one time. https://mybequestdigital.com/game-plan"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:24.801Z",
+    "generator": "hand-authored-local",
+    "reader": "both",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "quote-card",
+    "data": {
+      "eyebrow": "Game Plan Session",
+      "quote": "A plan you can run yourself.",
+      "attribution": "mybequestdigital.com/game-plan",
+      "quoteMark": false
+    },
+    "alt": "Green Bequest Digital card reading 'A plan you can run yourself.' with the address mybequestdigital.com/game-plan.",
+    "files": [
+      "2027-01-06.jpg"
+    ]
+  }
+}

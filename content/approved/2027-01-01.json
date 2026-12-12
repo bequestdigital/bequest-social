@@ -1,0 +1,43 @@
+{
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "weekday": "Fri",
+  "weekTheme": "A New Year",
+  "type": "WHY",
+  "hook": "Happy New Year from Alex and Tyler at Bequest Digital.",
+  "direction": "Hand-written branded post for businesses and churches.",
+  "facebook": {
+    "text": "Happy New Year from Alex and Tyler at Bequest Digital.\n\nThank you to the churches, ministries and business owners who trusted us with their work this year. We don't take that lightly, and we're looking forward to 2027."
+  },
+  "instagram": {
+    "text": "Happy New Year from Alex and Tyler at Bequest Digital.\n\nThank you to the churches, ministries and business owners who trusted us with their work this year. We don't take that lightly, and we're looking forward to 2027.",
+    "hashtags": [
+      "happynewyear",
+      "newyear2027"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Happy New Year from Alex and Tyler at Bequest Digital. Thank you for trusting us with your work this year. \"His mercies never come to an end; they are new every morning.\" Lam. 3:22–23"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:18.980Z",
+    "generator": "hand-authored-local",
+    "reader": "both",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "quote-card",
+    "data": {
+      "eyebrow": "Happy New Year",
+      "quote": "His mercies never come to an end; they are new every morning.",
+      "attribution": "Lamentations 3:22–23"
+    },
+    "alt": "Green Bequest Digital quote card with Lamentations 3:22–23: 'His mercies never come to an end; they are new every morning.'",
+    "files": [
+      "2027-01-01.jpg"
+    ]
+  }
+}

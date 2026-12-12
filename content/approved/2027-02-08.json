@@ -1,0 +1,48 @@
+{
+  "id": "2027-02-08",
+  "date": "2027-02-08",
+  "weekday": "Mon",
+  "weekTheme": "Getting Found",
+  "type": "TIP",
+  "hook": "A lot of people will find your business on their phone first, usually while they're in the middle of something else.",
+  "direction": "Hand-written video post for small businesses.",
+  "facebook": {
+    "text": "A lot of people will find your business on their phone first, usually while they're in the middle of something else.\n\nPull up your website on your phone today. Can you find the phone number in five seconds? Can you tap it to call? If not, that's your first fix of the month."
+  },
+  "instagram": {
+    "text": "A lot of people will find your business on their phone first, usually while they're in the middle of something else.\n\nPull up your website on your phone today. Can you find the phone number in five seconds? Can you tap it to call? If not, that's your first fix of the month.",
+    "hashtags": [
+      "mobilefirst",
+      "smallbusinesswebsite",
+      "localbusiness"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Pull up your website on your phone. Can you find the phone number in five seconds and tap it to call? If not, that's this month's first fix."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:30.636Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "promo-video",
+    "data": {
+      "source": "homepage hero montage (Mixkit free clips)",
+      "line": "most people find you on their phone first"
+    },
+    "alt": "Twelve-second montage of small business owners at work, with the text 'most people find you on their phone first'.",
+    "files": [
+      "2027-02-08.jpg"
+    ]
+  },
+  "video": {
+    "file": "2027-02-08.mp4",
+    "duration_seconds": 12,
+    "aspect": "4:5 (1080x1350)"
+  }
+}

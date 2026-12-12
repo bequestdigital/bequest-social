@@ -1,0 +1,88 @@
+{
+  "id": "2027-01-21",
+  "date": "2027-01-21",
+  "weekday": "Thu",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "Imagine automating your social graphics without getting AI slop.",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "Imagine automating your social graphics without getting AI slop.\n\nPaste your website link into Poaster and it pulls your real colors, fonts and logo on its own. Then it makes the graphic in every size you need, in your own brand. No designer required.\n\nTry it at poaster.co. You get 3 free downloads before you even sign up."
+  },
+  "instagram": {
+    "text": "Imagine automating your social graphics without getting AI slop.\n\nPaste your website link into Poaster and it pulls your real colors, fonts and logo, then makes the graphic in every size you need.\n\nTry it at poaster.co. 3 free downloads before you sign up.",
+    "hashtags": [
+      "marketingtools",
+      "socialmediamarketing",
+      "smallbusinessmarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Automate your social graphics without the AI slop. Paste your website link into Poaster and it pulls your real colors, fonts and logo. 3 free downloads, no signup: https://poaster.co/try"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:43.373Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "P35",
+        "photographer": "charlesdeluvio",
+        "unsplash_url": "https://unsplash.com/photos/DgoyKNgPiFQ",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P36",
+        "photographer": "Priscilla Du Preez",
+        "unsplash_url": "https://unsplash.com/photos/OEdkPaxYMXU",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P37",
+        "photographer": "Corinne Kutz",
+        "unsplash_url": "https://unsplash.com/photos/tMI2_-r5Nfo",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "P38",
+        "photographer": "Etienne Boulanger",
+        "unsplash_url": "https://unsplash.com/photos/aafOjsh-9jU",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "imagine automating your social graphics without the ai slop",
+          "photo": "P35"
+        },
+        {
+          "text": "paste your website link",
+          "photo": "P36"
+        },
+        {
+          "text": "it pulls your real colors, fonts and logo",
+          "photo": "P37"
+        },
+        {
+          "text": "then makes the graphic in every size you need",
+          "photo": "P38"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel of people working on laptops, with text: imagine automating your social graphics without the ai slop; paste your website link; it pulls your real colors, fonts and logo; then makes the graphic in every size you need.",
+    "files": [
+      "2027-01-21-1.jpg",
+      "2027-01-21-2.jpg",
+      "2027-01-21-3.jpg",
+      "2027-01-21-4.jpg"
+    ]
+  }
+}

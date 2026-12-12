@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-11",
+  "date": "2027-01-11",
+  "weekday": "Mon",
+  "weekTheme": "Plan the Year",
+  "type": "POV",
+  "hook": "Most planning is about what to add. We'd start with what to stop.",
+  "direction": "Hand-written ugc-photo post for small businesses.",
+  "facebook": {
+    "text": "Most planning is about what to add. We'd start with what to stop.\n\nThe social account nobody comments on. The ad you can't tell is working. Pick one and drop it on purpose, then give that time to something you know brings people in.\n\nIf you're not sure what's pulling its weight, the free scorecard is a good place to start: mybequestdigital.com/scorecard"
+  },
+  "instagram": {
+    "text": "Most planning is about what to add. We'd start with what to stop.\n\nThe social account nobody comments on. The ad you can't tell is working. Pick one, drop it on purpose, and give that time to something you know brings people in.\n\nNot sure what's pulling its weight? Start with the free scorecard: mybequestdigital.com/scorecard",
+    "hashtags": [
+      "smallbusinessowner",
+      "entrepreneurlife",
+      "smallbusinessmarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Most planning is about what to add. Start with what to stop: the account nobody comments on, the ad you can't tell is working. Free scorecard: https://mybequestdigital.com/scorecard"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:24.802Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B03",
+        "photographer": "Louis Hansel",
+        "unsplash_url": "https://unsplash.com/photos/qbC9hh0aRiY",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-photo",
+    "data": {
+      "slides": [
+        {
+          "text": "what are you going to stop doing in 2027?",
+          "photo": "B03"
+        }
+      ]
+    },
+    "alt": "A man in a cap standing behind a cafe counter, thinking, with the text 'what are you going to stop doing in 2027?'.",
+    "files": [
+      "2027-01-11.jpg"
+    ]
+  }
+}

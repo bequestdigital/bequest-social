@@ -1,0 +1,44 @@
+{
+  "id": "2027-02-15",
+  "date": "2027-02-15",
+  "weekday": "Mon",
+  "weekTheme": "Getting Found",
+  "type": "PROOF",
+  "hook": "Every project we take on starts with listening. Here's what Carolyn, a small business owner, said about working with us:",
+  "direction": "Hand-written branded post for small businesses.",
+  "facebook": {
+    "text": "Every project we take on starts with listening. Here's what Carolyn, a small business owner, said about working with us:\n\n\"Bequest Digital took the time to listen to my needs and learn about how my business works. They gave great attention to details and answered questions and concerns in a timely manner […] I will be hiring Bequest Digital again.\"\n\nThank you, Carolyn."
+  },
+  "instagram": {
+    "text": "Every project we take on starts with listening. Here's what Carolyn, a small business owner, said about working with us:\n\n\"Bequest Digital took the time to listen to my needs and learn about how my business works. They gave great attention to details and answered questions and concerns in a timely manner […] I will be hiring Bequest Digital again.\"\n\nThank you, Carolyn.",
+    "hashtags": [
+      "smallbusinessowner",
+      "clientlove",
+      "testimonial"
+    ]
+  },
+  "x": {
+    "posts": [
+      "\"Bequest Digital took the time to listen to my needs and learn about how my business works.\" Carolyn, small business owner. Thank you, Carolyn."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:37.035Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "quote-card",
+    "data": {
+      "eyebrow": "From a client",
+      "quote": "Bequest Digital took the time to listen to my needs and learn about how my business works.",
+      "attribution": "Carolyn, Small Business Owner"
+    },
+    "alt": "Bequest Digital quote card: 'Bequest Digital took the time to listen to my needs and learn about how my business works.' Carolyn, Small Business Owner.",
+    "files": [
+      "2027-02-15.jpg"
+    ]
+  }
+}

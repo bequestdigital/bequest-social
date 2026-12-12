@@ -1,0 +1,48 @@
+{
+  "id": "2027-01-25",
+  "date": "2027-01-25",
+  "weekday": "Mon",
+  "weekTheme": "Plan the Year",
+  "type": "POV",
+  "hook": "Pick one marketing channel and show up there every week. That will usually beat four channels you check once a month.",
+  "direction": "Hand-written video post for small businesses.",
+  "facebook": {
+    "text": "Pick one marketing channel and show up there every week. That will usually beat four channels you check once a month.\n\nStart where your customers already are. For a lot of local businesses that's Google and email. Give it 90 days before you judge it."
+  },
+  "instagram": {
+    "text": "Pick one marketing channel and show up there every week. That will usually beat four channels you check once a month.\n\nStart where your customers already are. For a lot of local businesses that's Google and email. Give it 90 days before you judge it.",
+    "hashtags": [
+      "smallbusinessmarketing",
+      "consistency",
+      "localbusiness"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Pick one marketing channel and show up there every week. For a lot of local businesses that's Google and email. Give it 90 days before you judge it."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:24.993Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "promo-video",
+    "data": {
+      "source": "homepage hero montage (Mixkit free clips)",
+      "line": "pick one channel. show up there every week."
+    },
+    "alt": "Twelve-second montage of small business owners at work, with the text 'pick one channel. show up there every week.'",
+    "files": [
+      "2027-01-25.jpg"
+    ]
+  },
+  "video": {
+    "file": "2027-01-25.mp4",
+    "duration_seconds": 12,
+    "aspect": "4:5 (1080x1350)"
+  }
+}

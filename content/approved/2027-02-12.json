@@ -1,0 +1,55 @@
+{
+  "id": "2027-02-12",
+  "date": "2027-02-12",
+  "weekday": "Fri",
+  "weekTheme": "Getting Found",
+  "type": "TIP",
+  "hook": "Reply to every Google review, including the bad ones.",
+  "direction": "Hand-written ugc-photo post for small businesses.",
+  "facebook": {
+    "text": "Reply to every Google review, including the bad ones.\n\nA short thank-you on a five-star review takes 30 seconds. A calm reply to a one-star review takes longer, but future customers read it and notice how you handle a problem.\n\nDon't argue. Thank them and give them a number to call you directly."
+  },
+  "instagram": {
+    "text": "Reply to every Google review, including the bad ones.\n\nA short thank-you on a five-star review takes 30 seconds. A calm reply to a one-star review takes longer, but future customers read it.\n\nDon't argue. Thank them and give them a number to call you directly.",
+    "hashtags": [
+      "googlereviews",
+      "reputationmanagement",
+      "smallbusinessowner"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Reply to every Google review, including the bad ones. Don't argue. Thank them and give them a number to call you directly. Future customers read the replies."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:36.954Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B26",
+        "photographer": "Vitaly Gariev",
+        "unsplash_url": "https://unsplash.com/photos/7npZTGLxACA",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-photo",
+    "data": {
+      "slides": [
+        {
+          "text": "reply to every google review. yes, even the bad ones.",
+          "photo": "B26"
+        }
+      ]
+    },
+    "alt": "A smiling man looking at his phone at a desk, with the text 'reply to every google review. yes, even the bad ones.'",
+    "files": [
+      "2027-02-12.jpg"
+    ]
+  }
+}

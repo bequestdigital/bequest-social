@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "weekday": "Fri",
+  "weekTheme": "Closing Out the Year",
+  "type": "POV",
+  "hook": "Someone is Googling your Christmas Eve service time right now.",
+  "direction": "Hand-written ig-native post for churches and ministries.",
+  "facebook": {
+    "text": "Someone is Googling your Christmas Eve service time right now.\n\nBefore Sunday, pull up your church on your phone the way a visitor would. Search the name, then check that your website and your Google listing show the same Christmas Eve times.\n\nIf they don't match, a visiting family could show up to a locked door. It's a five-minute fix."
+  },
+  "instagram": {
+    "text": "Someone is Googling your Christmas Eve service time right now.\n\nBefore Sunday, search your church on your phone the way a visitor would. Check that your website and your Google listing show the same times.\n\nIf they don't match, a visiting family could show up to a locked door. It's a five-minute fix.",
+    "hashtags": [
+      "churchcommunications",
+      "churchmarketing",
+      "christmaseve"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Someone is Googling your church's Christmas Eve service time right now. Check that your website and your Google listing say the same thing before Sunday."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:18.818Z",
+    "generator": "hand-authored-local",
+    "reader": "church",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "ig-native",
+    "data": {
+      "preset": "editorialSerif",
+      "text": "someone is googling your christmas eve service time right now",
+      "sub": "make sure google has the right one"
+    },
+    "alt": "Editorial-style text card: 'someone is googling your christmas eve service time right now' and 'make sure google has the right one'.",
+    "files": [
+      "2026-12-18.jpg"
+    ]
+  }
+}

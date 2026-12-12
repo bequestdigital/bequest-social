@@ -1,0 +1,49 @@
+{
+  "id": "2027-02-17",
+  "date": "2027-02-17",
+  "weekday": "Wed",
+  "weekTheme": "Getting Found",
+  "type": "GAMEPLAN",
+  "hook": "If you'd like a plan on paper before spring gets busy, this is a good month to do it.",
+  "direction": "Hand-written branded post for small businesses.",
+  "facebook": {
+    "text": "If you'd like a plan on paper before spring gets busy, this is a good month to do it.\n\nThe Game Plan Session is a 90-minute working call with Alex or Tyler. You take our free scorecard first, we work through the results together, and you leave with a written 90-day marketing plan you can run yourself.\n\nIt's $329, one time, and it's credited toward a monthly plan if you start one within 60 days.\n\nmybequestdigital.com/game-plan"
+  },
+  "instagram": {
+    "text": "If you'd like a plan on paper before spring gets busy, this is a good month to do it.\n\nThe Game Plan Session is a 90-minute working call with Alex or Tyler. You leave with a written 90-day marketing plan you can run yourself.\n\n$329, one time, and credited toward a monthly plan if you start one within 60 days.\n\nmybequestdigital.com/game-plan",
+    "hashtags": [
+      "smallbusinessmarketing",
+      "marketingplan",
+      "smallbusinessowner"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Want a plan on paper before spring gets busy? Game Plan Session: 90 minutes with Alex or Tyler, a written 90-day plan, $329 one time. https://mybequestdigital.com/game-plan"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:37.035Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "tip-card",
+    "data": {
+      "eyebrow": "Game Plan Session",
+      "title": "How a Game Plan Session works",
+      "items": [
+        "Pay and pick a time on our calendar",
+        "Take the free scorecard before the call",
+        "Meet with Alex or Tyler for 90 minutes",
+        "Leave with a written 90-day plan"
+      ]
+    },
+    "alt": "Bequest Digital card titled 'How a Game Plan Session works' with four steps from booking to a written 90-day plan.",
+    "files": [
+      "2027-02-17.jpg"
+    ]
+  }
+}

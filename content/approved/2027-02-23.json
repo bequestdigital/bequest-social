@@ -1,0 +1,88 @@
+{
+  "id": "2027-02-23",
+  "date": "2027-02-23",
+  "weekday": "Tue",
+  "weekTheme": "Meet Poaster",
+  "type": "POASTER",
+  "hook": "You can try Poaster before you sign up for anything.",
+  "direction": "Hand-written poaster post for Poaster prospects.",
+  "facebook": {
+    "text": "You can try Poaster before you sign up for anything.\n\nYou get 3 free downloads with no account and no card. Paste your link, make a graphic and see if it fits how you work.\n\npoaster.co/try"
+  },
+  "instagram": {
+    "text": "You can try Poaster before you sign up for anything.\n\n3 free downloads, no account, no card. Paste your link, make a graphic and see if it fits how you work.\n\npoaster.co/try",
+    "hashtags": [
+      "marketingtools",
+      "freetrial",
+      "socialmediamarketing"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Try Poaster before you sign up: 3 free downloads, no account, no card. https://poaster.co/try"
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:46.780Z",
+    "generator": "hand-authored-local",
+    "reader": null,
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files.",
+    "photo_credits": [
+      {
+        "code": "B27",
+        "photographer": "Vitaly Gariev",
+        "unsplash_url": "https://unsplash.com/photos/MrKe0XDlXek",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "B09",
+        "photographer": "Jakub Żerdzicki",
+        "unsplash_url": "https://unsplash.com/photos/TB7aNN4blTQ",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "B21",
+        "photographer": "Carlos Gil",
+        "unsplash_url": "https://unsplash.com/photos/v7ApM2nTnYE",
+        "license": "Unsplash License"
+      },
+      {
+        "code": "B04",
+        "photographer": "Nathan Dumlao",
+        "unsplash_url": "https://unsplash.com/photos/X_bbCAYzlTs",
+        "license": "Unsplash License"
+      }
+    ]
+  },
+  "image": {
+    "template": "ugc-carousel",
+    "data": {
+      "slides": [
+        {
+          "text": "try poaster before you sign up",
+          "photo": "B27"
+        },
+        {
+          "text": "3 free downloads",
+          "photo": "B09"
+        },
+        {
+          "text": "no account",
+          "photo": "B21"
+        },
+        {
+          "text": "no card",
+          "photo": "B04"
+        }
+      ]
+    },
+    "alt": "Four-slide photo carousel with text: try poaster before you sign up, 3 free downloads, no account, no card.",
+    "files": [
+      "2027-02-23-1.jpg",
+      "2027-02-23-2.jpg",
+      "2027-02-23-3.jpg",
+      "2027-02-23-4.jpg"
+    ]
+  }
+}

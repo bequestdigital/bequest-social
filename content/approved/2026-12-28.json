@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "weekday": "Mon",
+  "weekTheme": "Closing Out the Year",
+  "type": "TIP",
+  "hook": "A lot of people walked into a church for the first time this Christmas. Many of them won't hear from that church again.",
+  "direction": "Hand-written branded post for churches and ministries.",
+  "facebook": {
+    "text": "A lot of people walked into a church for the first time this Christmas. Many of them won't hear from that church again.\n\nThis week is the window. A short, personal note from someone on staff, or a member who sat nearby, goes a long way. Invite them to one specific thing in January. And update your website so the Christmas banner isn't the first thing they see when they look you up again.\n\nSwipe through for the four steps."
+  },
+  "instagram": {
+    "text": "A lot of people walked into a church for the first time this Christmas. Many of them won't hear from that church again.\n\nThis week is the window. Send a short, personal note. Invite them to one specific thing in January. Update the website so the Christmas banner is gone.\n\nSwipe through for the four steps.",
+    "hashtags": [
+      "churchcommunications",
+      "churchgrowth",
+      "guestfollowup"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Christmas visitors, this week: send a short personal note, invite them to one thing in January, take the Christmas banner off your website, and write their names down so someone checks in again next month."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:18.900Z",
+    "generator": "hand-authored-local",
+    "reader": "church",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "carousel",
+    "data": {
+      "eyebrow": "For churches",
+      "cover": {
+        "title": "Christmas visitors: what to do this week",
+        "subtitle": "Four simple steps"
+      },
+      "slides": [
+        {
+          "title": "Send a short note",
+          "body": "A text or card from a real person this week, while the service is still fresh."
+        },
+        {
+          "title": "Invite them to one thing",
+          "body": "Pick one next step in January, like a newcomers lunch or a class, and mention only that."
+        },
+        {
+          "title": "Update the website",
+          "body": "Take the Christmas banner down and show what's next. Visitors check it before they come back."
+        },
+        {
+          "title": "Keep a list",
+          "body": "Write their names down. Someone should check in again in about a month."
+        }
+      ],
+      "end": {
+        "title": "We help churches follow up well.",
+        "subtitle": "mybequestdigital.com"
+      }
+    },
+    "alt": "Six-slide Bequest Digital carousel for churches: 'Christmas visitors: what to do this week', with four follow-up steps.",
+    "files": [
+      "2026-12-28-1.jpg",
+      "2026-12-28-2.jpg",
+      "2026-12-28-3.jpg",
+      "2026-12-28-4.jpg",
+      "2026-12-28-5.jpg",
+      "2026-12-28-6.jpg"
+    ]
+  }
+}

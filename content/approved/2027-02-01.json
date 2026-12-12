@@ -1,0 +1,44 @@
+{
+  "id": "2027-02-01",
+  "date": "2027-02-01",
+  "weekday": "Mon",
+  "weekTheme": "Getting Found",
+  "type": "POV",
+  "hook": "Try this today. Grab your phone, open a private browser tab, and search for what you do plus your town. Skip your business name and type what a stranger would type.",
+  "direction": "Hand-written ig-native post for small businesses.",
+  "facebook": {
+    "text": "Try this today. Grab your phone, open a private browser tab, and search for what you do plus your town. Skip your business name and type what a stranger would type.\n\nDo you show up? Is your phone number right? Are your hours right?\n\nThat's what a new customer sees before they ever call you. February is a good month to fix it."
+  },
+  "instagram": {
+    "text": "Try this today. Open a private tab on your phone and search for what you do plus your town. Skip your business name and type what a stranger would type.\n\nDo you show up? Are your phone number and hours right?\n\nThat's what a new customer sees before they ever call you.",
+    "hashtags": [
+      "localseo",
+      "smallbusinesstips",
+      "googlebusinessprofile"
+    ]
+  },
+  "x": {
+    "posts": [
+      "Search for what you do plus your town, in a private tab on your phone. Not your business name. That's what a new customer sees before they call."
+    ]
+  },
+  "meta": {
+    "status": "queued",
+    "generated_at": "2026-12-12T20:57:30.549Z",
+    "generator": "hand-authored-local",
+    "reader": "biz",
+    "notes": "Dec 2026–Feb 2027 hand-written batch (Alex 12/11/26: all recommendations, Claude writes and picks). Humanizing pass + banned-tell lint run; figures checked against the facts files."
+  },
+  "image": {
+    "template": "ig-native",
+    "data": {
+      "preset": "memeCaps",
+      "text": "google your business like a stranger would",
+      "sub": ""
+    },
+    "alt": "Bold all-caps text card: 'google your business like a stranger would'.",
+    "files": [
+      "2027-02-01.jpg"
+    ]
+  }
+}
