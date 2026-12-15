@@ -294,9 +294,15 @@ async function publishX(pkg, imagePaths, videoPath) {
         mediaSkipped = `image dropped on X (HTTP ${code} with media) — posted text-only`;
         console.warn(`X: ${mediaSkipped}`);
         delete body.media;
-        res = await client.v2.tweet(body);
+        try {
+          res = await client.v2.tweet(body);
+        } catch (e2) {
+          throw new Error(`${e2.message} ${JSON.stringify(e2?.data || {}).slice(0, 400)}`);
+        }
       } else {
-        throw e;
+        // X's reason (duplicate, suspended app, credits, permissions) lives in
+        // e.data; the bare "Request failed with code 403" hides it.
+        throw new Error(`${e.message} ${JSON.stringify(e?.data || {}).slice(0, 400)}`);
       }
     }
     replyTo = res.data.id;
