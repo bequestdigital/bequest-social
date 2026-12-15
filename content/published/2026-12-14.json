@@ -23,7 +23,7 @@
     ]
   },
   "meta": {
-    "status": "queued",
+    "status": "published",
     "generated_at": "2026-12-12T20:57:18.642Z",
     "generator": "hand-authored-local",
     "reader": "biz",
@@ -58,9 +58,12 @@
       "at": "2026-12-14T07:38:00.180Z"
     },
     "x": {
-      "ok": false,
-      "error": "Request failed with code 403",
-      "at": "2026-12-14T07:38:06.399Z"
+      "ok": true,
+      "id": "2132631327518142861",
+      "thread_ids": [
+        "2132631327518142861"
+      ],
+      "at": "2026-12-15T00:18:25.761Z"
     }
   }
 }
