@@ -1,10 +1,10 @@
 {
   "brand": "bequest",
-  "updated_at": "2026-12-12T04:59:41.896Z",
+  "updated_at": "2026-12-16T05:30:37.561Z",
   "sample": {
     "scored": 0,
-    "matured": 59,
-    "total": 62
+    "matured": 62,
+    "total": 64
   },
   "data_quality": {
     "usable_channels": [
@@ -13,7 +13,7 @@
     ],
     "blocked": [],
     "sufficient": false,
-    "reason": "the typical post reaches too few people to rank (median reach FB 1, IG 6; median engagement FB 0, IG 1). Scoring needs a median of at least 25 reach or 2 engagements on a channel. This is a distribution problem, not a copy problem."
+    "reason": "the typical post reaches too few people to rank (median reach FB 1, IG 5; median engagement FB 0, IG 1). Scoring needs a median of at least 25 reach or 2 engagements on a channel. This is a distribution problem, not a copy problem."
   },
   "weights": {
     "type": {
