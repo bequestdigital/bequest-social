@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-16T05:30:36.034Z",
+  "at": "2026-12-18T17:17:59.403Z",
   "posts_checked": 18,
   "channels": {
     "fb": {
-      "ok": 16,
+      "ok": 17,
       "permission": 0,
-      "other": 2
+      "other": 1
     },
     "fb_insights": {
-      "ok": 16,
+      "ok": 17,
       "permission": 0,
       "other": 0
     },
