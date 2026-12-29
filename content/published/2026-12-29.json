@@ -39,9 +39,31 @@
     "aspect": "9:16 (1080x1920)"
   },
   "meta": {
-    "status": "queued",
+    "status": "published",
     "generated_at": "2026-11-17T23:59:00.000Z",
     "generator": "hand-authored-local",
     "notes": "Poaster promo from the HeyCatch Videos deck reviewed 11/17/26 (7 of 20 cards kept; every card showing a face or a fabricated first-person testimonial rejected). Captions drafted, humanized, diffed; claims checked against content/poaster-facts.json. Tue/Thu Poaster slots per Alex 11/10 (post more). HeyCatch subscription cancelled 11/17, access ends 11/23."
+  },
+  "results": {
+    "fb": {
+      "ok": true,
+      "id": "1504026991056933",
+      "video": true,
+      "at": "2026-12-29T20:59:17.695Z"
+    },
+    "ig": {
+      "ok": true,
+      "id": "17922082695560798",
+      "video": true,
+      "at": "2026-12-29T20:59:54.650Z"
+    },
+    "x": {
+      "ok": true,
+      "id": "2138017198195277915",
+      "thread_ids": [
+        "2138017198195277915"
+      ],
+      "at": "2026-12-29T20:59:57.303Z"
+    }
   }
 }
