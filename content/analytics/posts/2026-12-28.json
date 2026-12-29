@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-28",
+  "type": "TIP",
+  "template": "carousel",
+  "weekday": 1,
+  "hook": "A lot of people walked into a church for the first time this Christmas. Many of them won't hear from that church again.",
+  "week_theme": "Closing Out the Year",
+  "image_count": 6,
+  "published_at": "2026-12-28T23:33:53.728Z",
+  "channels": {
+    "fb": {
+      "permalink": "https://www.facebook.com/122131559427264758/posts/122137266123264758",
+      "created_time": "2026-12-28T23:33:49+0000",
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0,
+      "views": 2,
+      "reach": 2,
+      "clicks": 0
+    },
+    "ig": {
+      "permalink": "https://www.instagram.com/p/DhgsbNWD9yJ/",
+      "created_time": "2026-12-28T23:34:43+0000",
+      "media_type": "CAROUSEL_ALBUM",
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "engagement": 1,
+      "reach": 3,
+      "views": 11,
+      "total_interactions": 1
+    },
+    "x": {
+      "created_time": "2026-12-28T23:34:50.000Z",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "engagement": 0,
+      "impressions": 6,
+      "clicks": null
+    }
+  },
+  "snapshots": [
+    {
+      "at": "2026-12-29T19:33:39.332Z",
+      "age_days": 1,
+      "channels": {
+        "fb": {
+          "reactions": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "views": 2,
+          "reach": 2,
+          "clicks": 0
+        },
+        "ig": {
+          "likes": 1,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "engagement": 1,
+          "reach": 3,
+          "views": 11,
+          "total_interactions": 1
+        },
+        "x": {
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "engagement": 0,
+          "impressions": 6,
+          "clicks": null
+        }
+      }
+    }
+  ],
+  "fetched_at": "2026-12-29T19:33:39.332Z",
+  "age_days_at_fetch": 1,
+  "matured": false
+}
